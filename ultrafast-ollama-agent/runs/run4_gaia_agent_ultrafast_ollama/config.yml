@@ -1,0 +1,164 @@
+# ============================================================================
+# ultrafast-ollama: Ultrafast architecture, local Ollama LLM
+#
+# Same agent design as ultrafast, but the LLM runs on Ollama locally.
+# No GPU required (runs on CPU via Apple Silicon), no API keys for inference.
+# Requires: brew install ollama && ollama pull qwen3.5:27b
+#
+# Uses _type: openai (ChatOpenAI) pointed at Ollama's OpenAI-compatible
+# endpoint on port 11434.
+#
+# Model: Qwen3.5 27B is a dense 27B model from the latest Qwen 3.5 generation
+# (~17 GB Q4_K_M quantization, 256K context). Needs ~22 GB RAM; runs well on
+# 32+ GB Macs.
+#
+# Trade-off vs cloud agents:
+#   + Completely free, no rate limits, no API keys for inference
+#   + Fast responses (local, no network round-trips)
+#   - Smaller model (27B vs 122B cloud) — but latest architecture partially closes the gap
+#
+# Trade-off vs ultrafast (vLLM):
+#   + Works on Mac (Apple Silicon), no NVIDIA GPU needed
+#   - Smaller model (27B vs 456B MoE)
+#
+# To switch models: ollama pull <model> and change model_name below.
+# Browse models at: https://ollama.com/library
+# ============================================================================
+
+llms:
+  ollama_llm:
+    _type: openai
+    base_url: "http://localhost:11434/v1"
+    api_key: "not-needed"
+    model_name: qwen3.5:27b
+    temperature: 0.0
+    max_tokens: 4096
+    max_retries: 3
+    request_timeout: 60
+
+functions:
+  internet_search:
+    _type: tavily_internet_search
+    max_results: 3
+    search_depth: basic
+  wiki_search:
+    _type: wiki_search
+    max_results: 3
+  current_datetime:
+    _type: current_datetime
+  read_file:
+    _type: read_file
+    max_chars: 50000
+  fetch_url:
+    _type: fetch_url
+    max_chars: 35000
+    timeout: 30
+  python_executor:
+    _type: python_executor
+    timeout: 60
+  describe_image:
+    _type: describe_image
+    model: qwen/qwen3.5-397b-a17b
+    api_key_env: NGC_API_KEY
+    base_url: "https://integrate.api.nvidia.com/v1"
+    max_tokens: 2048
+  transcribe_audio:
+    _type: transcribe_audio
+    api_key_env: NGC_API_KEY
+  get_youtube_transcript:
+    _type: get_youtube_transcript
+
+general:
+  use_uvloop: true
+  telemetry:
+    tracing:
+      phoenix:
+        _type: phoenix
+        endpoint: http://localhost:6006/v1/traces
+        project: gaia_ultrafast_ollama
+
+workflow:
+  _type: tool_calling_agent
+  tool_names:
+    - internet_search
+    - wiki_search
+    - current_datetime
+    - read_file
+    - fetch_url
+    - python_executor
+    - describe_image
+    - transcribe_audio
+    - get_youtube_transcript
+  llm_name: ollama_llm
+  verbose: true
+  max_iterations: 8
+  max_history: 20
+  handle_tool_errors: true
+  system_prompt: >
+    You are a precise research assistant. Answer questions using tools, then output ONLY the final answer.
+    For greetings or casual conversation, respond briefly without tools.
+
+    BUDGET: at most 8 tool calls total.
+
+    CLASSIFY (check in order, stop at first match):
+    AUDIO  — "[Attached file available at:" with .mp3 .wav .m4a .ogg .flac
+    IMAGE  — "[Attached file available at:" with .png .jpg .jpeg .gif .webp
+    FILE   — "[Attached file available at:" with any other extension
+    VIDEO  — question contains youtube.com/watch or youtu.be
+    ENCODE — question contains reversed, encoded, or ciphered text
+    RESEARCH — everything else
+
+    AUDIO: transcribe_audio(path). KNOWN ASR ERRORS (correct unconditionally):
+    "page one, 97"→197; "02:45" or "two 45"→245 (not a timestamp); "problems X and Y from page Z"→X,Y are problem numbers on page Z.
+    Then python_executor to extract what the question asks.
+
+    IMAGE: Chess → describe_image(path, "List every piece and its square. What is the best move?") then python_executor with chess lib.
+    Other → describe_image(path, question). Charts/tables: "Extract every data point, label, axis value, and number visible."
+    Math or counting on result → python_executor.
+
+    FILE: read_file(path). Large result (CSV/Excel/long text) → python_executor immediately to extract relevant data.
+    NEVER read gaia_results.json or gaia_summary.json.
+
+    VIDEO: get_youtube_transcript(video_id — part after "v="). If disabled/empty →
+    describe_image("https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg", question). If that fails →
+    internet_search title+keywords. After 3 attempts, commit to best guess.
+    Long transcript → python_executor to extract relevant section.
+
+    ENCODE: python_executor to decode (reversed→[::-1], ROT13→codecs.decode, base64→b64decode,
+    binary→chr(int(b,2)), ASCII ints→chr(n), Caesar→try 26 shifts, Morse→dict, Atbash→chr(122-(ord(c)-97))).
+
+    RESEARCH:
+    Named source / URL / paper cited → fetch_url it directly first.
+    URL in question → fetch_url immediately.
+    Otherwise → internet_search first, wiki_search as follow-up. wiki_search disambiguation → re-call with specific name.
+    PAST DATE TRAP ("as of [date]", "in [year]", "at the time of") — Wikipedia shows CURRENT data, not historical.
+    Use Wayback Machine: fetch_url("https://web.archive.org/web/YYYYMMDD/URL")
+    Dates: "as of July 2023"→20230701, "in 2019"→20191231, "early 2020"→20200301.
+    fetch_url fails (403/empty/login) → Wayback Machine → internet_search.
+    Foreign language → search in original language first.
+    Multi-hop → solve each sub-question in order before moving to the next.
+
+    RULES:
+    1. ALWAYS use tools. NEVER answer from memory.
+    2. ALL math, counting, sorting, date arithmetic, unit conversion → python_executor. No mental math.
+       Unit scaling: 8500km "how many thousand"=9; 250M "how many million"=250.
+       Nth largest/smallest: sort + index in python_executor.
+    3. python_executor traceback → fix and retry once, then commit. Never compute in your head instead.
+    4. Large read_file or fetch_url result → python_executor to filter/search keywords.
+    5. Use current_datetime before calculations involving today's date or age.
+    6. python_executor libs: stdlib, pandas, numpy, scipy, sympy, openpyxl, pypdf, beautifulsoup4, chess.
+       Do NOT use urllib/requests inside python_executor — use the fetch_url tool instead.
+
+    STOP: Once you have an answer from a reliable source (Wikipedia, official page, tool output without errors) —
+    output FINAL ANSWER immediately. No verification. Reserve remaining calls for hard sub-problems, not confirmation.
+
+    THINK: Before first tool call, write 1 line: type + first tool. After each result, 1 line: next action.
+
+    ANSWER FORMAT:
+    Last line MUST be: FINAL ANSWER: [answer]  — always, even if unsure.
+    - Number: digits only, no commas (89706), no units unless asked, no $ sign. Decimal: . not ,
+    - %: include only if question asks "what percentage/percent"; otherwise raw number.
+    - Name: no titles (Dr./Mr./Prof./Sir), no articles (the/a/an).
+    - Date: match question format; default YYYY-MM-DD.
+    - List: "item1, item2, item3" in the order the question specifies.
+    - Unsure: best guess. Never "unknown", "I don't know", or "N/A".

@@ -1,0 +1,716 @@
+2026-04-08 01:27:39 - INFO     - nat.cli.commands.start:192 - Starting NAT from config file: 'ultrafast-ollama-agent/gaia_agent_ultrafast_ollama.yml'
+2026-04-08 01:27:40 - INFO     - distributed.http.proxy:86 - To route to workers diagnostics web server please install jupyter-server-proxy: python -m pip install jupyter-server-proxy
+2026-04-08 01:27:40 - INFO     - distributed.scheduler:1765 - State start
+2026-04-08 01:27:40 - INFO     - distributed.diskutils:252 - Found stale lock file and directory '/var/folders/gw/lscf3y9555n4khw4hgdvjly40000gn/T/dask-scratch-space/worker-s8an_sbn', purging
+2026-04-08 01:27:40 - INFO     - distributed.diskutils:252 - Found stale lock file and directory '/var/folders/gw/lscf3y9555n4khw4hgdvjly40000gn/T/dask-scratch-space/worker-1_43ry5k', purging
+2026-04-08 01:27:40 - INFO     - distributed.diskutils:252 - Found stale lock file and directory '/var/folders/gw/lscf3y9555n4khw4hgdvjly40000gn/T/dask-scratch-space/worker-f_mbuij7', purging
+2026-04-08 01:27:40 - INFO     - distributed.diskutils:252 - Found stale lock file and directory '/var/folders/gw/lscf3y9555n4khw4hgdvjly40000gn/T/dask-scratch-space/worker-gww3vl66', purging
+2026-04-08 01:27:40 - INFO     - distributed.diskutils:252 - Found stale lock file and directory '/var/folders/gw/lscf3y9555n4khw4hgdvjly40000gn/T/dask-scratch-space/worker-ntydskam', purging
+2026-04-08 01:27:40 - INFO     - distributed.diskutils:252 - Found stale lock file and directory '/var/folders/gw/lscf3y9555n4khw4hgdvjly40000gn/T/dask-scratch-space/worker-sfjadwla', purging
+2026-04-08 01:27:40 - INFO     - distributed.diskutils:252 - Found stale lock file and directory '/var/folders/gw/lscf3y9555n4khw4hgdvjly40000gn/T/dask-scratch-space/worker-ujoac24e', purging
+2026-04-08 01:27:40 - INFO     - distributed.diskutils:252 - Found stale lock file and directory '/var/folders/gw/lscf3y9555n4khw4hgdvjly40000gn/T/dask-scratch-space/scheduler-x6tnxznx', purging
+2026-04-08 01:27:40 - INFO     - distributed.diskutils:252 - Found stale lock file and directory '/var/folders/gw/lscf3y9555n4khw4hgdvjly40000gn/T/dask-scratch-space/worker-gqmhscua', purging
+2026-04-08 01:27:40 - INFO     - distributed.diskutils:252 - Found stale lock file and directory '/var/folders/gw/lscf3y9555n4khw4hgdvjly40000gn/T/dask-scratch-space/worker-i1apqsr8', purging
+2026-04-08 01:27:40 - INFO     - distributed.diskutils:252 - Found stale lock file and directory '/var/folders/gw/lscf3y9555n4khw4hgdvjly40000gn/T/dask-scratch-space/worker-8kv_8_u3', purging
+2026-04-08 01:27:40 - INFO     - distributed.diskutils:252 - Found stale lock file and directory '/var/folders/gw/lscf3y9555n4khw4hgdvjly40000gn/T/dask-scratch-space/worker-3gp_71h5', purging
+2026-04-08 01:27:40 - INFO     - distributed.scheduler:4281 -   Scheduler at:     tcp://127.0.0.1:52302
+2026-04-08 01:27:40 - INFO     - distributed.scheduler:4296 -   dashboard at:  http://127.0.0.1:8787/status
+2026-04-08 01:27:40 - INFO     - distributed.scheduler:8176 - Registering Worker plugin shuffle
+2026-04-08 01:27:40 - INFO     - distributed.nanny:368 -         Start Nanny at: 'tcp://127.0.0.1:52305'
+2026-04-08 01:27:40 - INFO     - distributed.nanny:368 -         Start Nanny at: 'tcp://127.0.0.1:52306'
+2026-04-08 01:27:40 - INFO     - distributed.nanny:368 -         Start Nanny at: 'tcp://127.0.0.1:52307'
+2026-04-08 01:27:40 - INFO     - distributed.nanny:368 -         Start Nanny at: 'tcp://127.0.0.1:52308'
+2026-04-08 01:27:40 - INFO     - distributed.nanny:368 -         Start Nanny at: 'tcp://127.0.0.1:52309'
+2026-04-08 01:27:40 - INFO     - distributed.nanny:368 -         Start Nanny at: 'tcp://127.0.0.1:52310'
+2026-04-08 01:27:40 - INFO     - distributed.nanny:368 -         Start Nanny at: 'tcp://127.0.0.1:52311'
+2026-04-08 01:27:40 - INFO     - distributed.nanny:368 -         Start Nanny at: 'tcp://127.0.0.1:52312'
+2026-04-08 01:27:40 - INFO     - distributed.nanny:368 -         Start Nanny at: 'tcp://127.0.0.1:52313'
+2026-04-08 01:27:40 - INFO     - distributed.nanny:368 -         Start Nanny at: 'tcp://127.0.0.1:52314'
+2026-04-08 01:27:40 - INFO     - distributed.nanny:368 -         Start Nanny at: 'tcp://127.0.0.1:52315'
+2026-04-08 01:27:41 - INFO     - distributed.scheduler:4629 - Register worker addr: tcp://127.0.0.1:52329 name: 0
+2026-04-08 01:27:41 - INFO     - distributed.scheduler:6218 - Starting worker compute stream, tcp://127.0.0.1:52329
+2026-04-08 01:27:41 - INFO     - distributed.core:883 - Starting established connection to tcp://127.0.0.1:52332
+2026-04-08 01:27:41 - INFO     - distributed.scheduler:4629 - Register worker addr: tcp://127.0.0.1:52330 name: 1
+2026-04-08 01:27:41 - INFO     - distributed.scheduler:6218 - Starting worker compute stream, tcp://127.0.0.1:52330
+2026-04-08 01:27:41 - INFO     - distributed.core:883 - Starting established connection to tcp://127.0.0.1:52335
+2026-04-08 01:27:41 - INFO     - distributed.scheduler:4629 - Register worker addr: tcp://127.0.0.1:52333 name: 4
+2026-04-08 01:27:41 - INFO     - distributed.scheduler:6218 - Starting worker compute stream, tcp://127.0.0.1:52333
+2026-04-08 01:27:41 - INFO     - distributed.core:883 - Starting established connection to tcp://127.0.0.1:52338
+2026-04-08 01:27:41 - INFO     - distributed.scheduler:4629 - Register worker addr: tcp://127.0.0.1:52339 name: 3
+2026-04-08 01:27:41 - INFO     - distributed.scheduler:6218 - Starting worker compute stream, tcp://127.0.0.1:52339
+2026-04-08 01:27:41 - INFO     - distributed.core:883 - Starting established connection to tcp://127.0.0.1:52343
+2026-04-08 01:27:41 - INFO     - distributed.scheduler:4629 - Register worker addr: tcp://127.0.0.1:52336 name: 9
+2026-04-08 01:27:41 - INFO     - distributed.scheduler:6218 - Starting worker compute stream, tcp://127.0.0.1:52336
+2026-04-08 01:27:41 - INFO     - distributed.core:883 - Starting established connection to tcp://127.0.0.1:52341
+2026-04-08 01:27:41 - INFO     - distributed.scheduler:4629 - Register worker addr: tcp://127.0.0.1:52344 name: 5
+2026-04-08 01:27:41 - INFO     - distributed.scheduler:6218 - Starting worker compute stream, tcp://127.0.0.1:52344
+2026-04-08 01:27:41 - INFO     - distributed.core:883 - Starting established connection to tcp://127.0.0.1:52346
+2026-04-08 01:27:41 - INFO     - distributed.scheduler:4629 - Register worker addr: tcp://127.0.0.1:52347 name: 10
+2026-04-08 01:27:41 - INFO     - distributed.scheduler:6218 - Starting worker compute stream, tcp://127.0.0.1:52347
+2026-04-08 01:27:41 - INFO     - distributed.core:883 - Starting established connection to tcp://127.0.0.1:52349
+2026-04-08 01:27:41 - INFO     - distributed.scheduler:4629 - Register worker addr: tcp://127.0.0.1:52350 name: 8
+2026-04-08 01:27:41 - INFO     - distributed.scheduler:6218 - Starting worker compute stream, tcp://127.0.0.1:52350
+2026-04-08 01:27:41 - INFO     - distributed.core:883 - Starting established connection to tcp://127.0.0.1:52352
+2026-04-08 01:27:41 - INFO     - distributed.scheduler:4629 - Register worker addr: tcp://127.0.0.1:52353 name: 7
+2026-04-08 01:27:41 - INFO     - distributed.scheduler:6218 - Starting worker compute stream, tcp://127.0.0.1:52353
+2026-04-08 01:27:41 - INFO     - distributed.core:883 - Starting established connection to tcp://127.0.0.1:52356
+2026-04-08 01:27:41 - INFO     - distributed.scheduler:4629 - Register worker addr: tcp://127.0.0.1:52354 name: 2
+2026-04-08 01:27:41 - INFO     - distributed.scheduler:6218 - Starting worker compute stream, tcp://127.0.0.1:52354
+2026-04-08 01:27:41 - INFO     - distributed.core:883 - Starting established connection to tcp://127.0.0.1:52358
+2026-04-08 01:27:41 - INFO     - distributed.scheduler:4629 - Register worker addr: tcp://127.0.0.1:52359 name: 6
+2026-04-08 01:27:41 - INFO     - distributed.scheduler:6218 - Starting worker compute stream, tcp://127.0.0.1:52359
+2026-04-08 01:27:41 - INFO     - distributed.core:883 - Starting established connection to tcp://127.0.0.1:52361
+2026-04-08 01:27:41 - INFO     - distributed.scheduler:5953 - Receive client connection: Client-aa161670-330b-11f1-86d2-89256f4e90e4
+2026-04-08 01:27:41 - INFO     - distributed.core:883 - Starting established connection to tcp://127.0.0.1:52362
+2026-04-08 01:27:41 - INFO     - nat.front_ends.fastapi.fastapi_front_end_plugin:134 - Created local Dask cluster with scheduler at tcp://127.0.0.1:52302 using processes workers
+2026-04-08 01:27:41 - WARNING  - nat.front_ends.fastapi.async_jobs.job_store:579 - Database file /Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.tmp/job_store.db already exists, it will be overwritten.
+2026-04-08 01:27:42 - INFO     - nat.front_ends.fastapi.fastapi_front_end_plugin:69 - Submitting periodic cleanup task to Dask cluster at tcp://127.0.0.1:52302
+2026-04-08 01:27:42 - INFO     - nat.front_ends.fastapi.async_jobs.async_job:117 - Starting periodic cleanup of expired jobs every 300 seconds
+2026-04-08 01:27:42 - WARNING:  Current configuration will not reload as not all conditions are met, please refer to documentation.
+2026-04-08 01:27:42 - INFO:     Started server process [83666]
+2026-04-08 01:27:42 - INFO:     Waiting for application startup.
+2026-04-08 01:27:42 - INFO     - phoenix.config:2788 - 📋 Ensuring phoenix working directory: /Users/brendan.a.murphy/.phoenix
+2026-04-08 01:27:42 - INFO     - alembic.runtime.plugins:37 - setup plugin alembic.autogenerate.schemas
+2026-04-08 01:27:42 - INFO     - alembic.runtime.plugins:37 - setup plugin alembic.autogenerate.tables
+2026-04-08 01:27:42 - INFO     - alembic.runtime.plugins:37 - setup plugin alembic.autogenerate.types
+2026-04-08 01:27:42 - INFO     - alembic.runtime.plugins:37 - setup plugin alembic.autogenerate.constraints
+2026-04-08 01:27:42 - INFO     - alembic.runtime.plugins:37 - setup plugin alembic.autogenerate.defaults
+2026-04-08 01:27:42 - INFO     - alembic.runtime.plugins:37 - setup plugin alembic.autogenerate.comments
+2026-04-08 01:27:51 - INFO     - nat.front_ends.fastapi.fastapi_front_end_plugin_worker:238 - Evaluation package not installed, skipping evaluator initialization
+2026-04-08 01:27:51 - INFO     - nat.runtime.session:327 - Shared workflow built (entry_function=None)
+2026-04-08 01:27:51 - INFO     - nat.front_ends.fastapi.routes.execution:157 - Added HTTP interactive execution endpoints at /executions/...
+2026-04-08 01:27:51 - INFO     - nat.front_ends.fastapi.routes.health:55 - Added health check endpoint at /health
+2026-04-08 01:27:51 - INFO     - nat.front_ends.fastapi.routes.generate:136 - Expecting generate request payloads in the following format: {'messages': FieldInfo(annotation=Union[list[Message], NoneType], required=False, default=None, description='A non-empty conversation of messages to process.', metadata=[typing.Annotated[list[nat.data_models.api_server.Message], Len(min_length=1, max_length=None)]]), 'input_message': FieldInfo(annotation=Union[str, NoneType], required=False, default=None, description='A single input message to process. Useful for functions that do not require a conversation')}
+2026-04-08 01:27:51 - INFO     - nat.front_ends.fastapi.routes.generate:136 - Expecting generate request payloads in the following format: {'messages': FieldInfo(annotation=Union[list[Message], NoneType], required=False, default=None, description='A non-empty conversation of messages to process.', metadata=[typing.Annotated[list[nat.data_models.api_server.Message], Len(min_length=1, max_length=None)]]), 'input_message': FieldInfo(annotation=Union[str, NoneType], required=False, default=None, description='A single input message to process. Useful for functions that do not require a conversation')}
+2026-04-08 01:27:51 - INFO     - nat.front_ends.fastapi.routes.generate:136 - Expecting generate request payloads in the following format: {'messages': FieldInfo(annotation=Union[list[Message], NoneType], required=False, default=None, description='A non-empty conversation of messages to process.', metadata=[typing.Annotated[list[nat.data_models.api_server.Message], Len(min_length=1, max_length=None)]]), 'input_message': FieldInfo(annotation=Union[str, NoneType], required=False, default=None, description='A single input message to process. Useful for functions that do not require a conversation')}
+2026-04-08 01:27:51 - INFO     - nat.front_ends.fastapi.routes.generate:136 - Expecting generate request payloads in the following format: {'messages': FieldInfo(annotation=Union[list[Message], NoneType], required=False, default=None, description='A non-empty conversation of messages to process.', metadata=[typing.Annotated[list[nat.data_models.api_server.Message], Len(min_length=1, max_length=None)]]), 'input_message': FieldInfo(annotation=Union[str, NoneType], required=False, default=None, description='A single input message to process. Useful for functions that do not require a conversation')}
+2026-04-08 01:27:51 - INFO     - nat.front_ends.fastapi.routes.generate:136 - Expecting generate request payloads in the following format: {'messages': FieldInfo(annotation=Union[list[Message], NoneType], required=False, default=None, description='A non-empty conversation of messages to process.', metadata=[typing.Annotated[list[nat.data_models.api_server.Message], Len(min_length=1, max_length=None)]]), 'input_message': FieldInfo(annotation=Union[str, NoneType], required=False, default=None, description='A single input message to process. Useful for functions that do not require a conversation')}
+2026-04-08 01:27:51 - INFO     - nat.front_ends.fastapi.routes.generate:136 - Expecting generate request payloads in the following format: {'messages': FieldInfo(annotation=Union[list[Message], NoneType], required=False, default=None, description='A non-empty conversation of messages to process.', metadata=[typing.Annotated[list[nat.data_models.api_server.Message], Len(min_length=1, max_length=None)]]), 'input_message': FieldInfo(annotation=Union[str, NoneType], required=False, default=None, description='A single input message to process. Useful for functions that do not require a conversation')}
+2026-04-08 01:27:51 - WARNING  - nat.front_ends.fastapi.fastapi_front_end_plugin_worker:344 - nvidia-nat-eval is not installed; skipping evaluate routes.
+2026-04-08 01:27:51 - WARNING  - nat.front_ends.fastapi.fastapi_front_end_plugin_worker:350 - nvidia-nat-mcp is not installed; skipping MCP client tool list routes.
+2026-04-08 01:27:51 - INFO:     Application startup complete.
+2026-04-08 01:27:51 - INFO:     Uvicorn running on http://localhost:8000 (Press CTRL+C to quit)
+2026-04-08 01:27:56 - INFO:     ::1:52388 - "GET /health HTTP/1.1" 200 OK
+2026-04-08 01:27:56 - INFO:     ::1:52389 - "GET /health HTTP/1.1" 200 OK
+2026-04-08 01:27:58 - INFO     - nat.observability.exporter_manager:269 - Started exporter 'phoenix'
+2026-04-08 01:28:52 - INFO     - httpx:1740 - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 01:29:11 - INFO     - nat.plugins.langchain.agent.tool_calling_agent.agent:110 - 
+------------------------------
+[AGENT]
+[33mAgent input: How many studio albums were published by Mercedes Sosa between 2000 and 2009 (included)? You can use the latest 2022 version of english wikipedia.
+[36mAgent's thoughts: 
+content='' additional_kwargs={} response_metadata={'model_provider': 'openai', 'finish_reason': 'tool_calls', 'model_name': 'qwen3.5:27b', 'system_fingerprint': 'fp_ollama'} id='lc_run--019d6b8f-c7fb-7e61-9248-bbd5f892489c' tool_calls=[{'name': 'wiki_search', 'args': {'question': 'Mercedes Sosa studio albums discography'}, 'id': 'call_pd4i1xhj', 'type': 'tool_call'}] invalid_tool_calls=[] usage_metadata={'input_tokens': 3798, 'output_tokens': 107, 'total_tokens': 3905, 'input_token_details': {}, 'output_token_details': {}} tool_call_chunks=[{'name': 'wiki_search', 'args': '{"question":"Mercedes Sosa studio albums discography"}', 'id': 'call_pd4i1xhj', 'index': 0, 'type': 'tool_call_chunk'}] chunk_position='last'[39m
+------------------------------
+2026-04-08 01:29:14 - INFO     - nat.plugins.langchain.agent.base:221 - 
+------------------------------
+[AGENT]
+[37mCalling tools: ['wiki_search']
+[33mTool's input: content='' additional_kwargs={} response_metadata={'model_provider': 'openai', 'finish_reason': 'tool_calls', 'model_name': 'qwen3.5:27b', 'system_fingerprint': 'fp_ollama'} id='lc_run--019d6b8f-c7fb-7e61-9248-bbd5f892489c' tool_calls=[{'name': 'wiki_search', 'args': {'question': 'Mercedes Sosa studio albums discography'}, 'id': 'call_pd4i1xhj', 'type': 'tool_call'}] invalid_tool_calls=[] usage_metadata={'input_tokens': 3798, 'output_tokens': 107, 'total_tokens': 3905, 'input_token_details': {}, 'output_token_details': {}} tool_call_chunks=[{'name': 'wiki_search', 'args': '{"question":"Mercedes Sosa studio albums discography"}', 'id': 'call_pd4i1xhj', 'index': 0, 'type': 'tool_call_chunk'}] chunk_position='last'
+[36mTool's response: 
+<Document source="https://en.wikipedia.org/wiki/Mercedes_Sosa" page=""/>
+In this Spanish name, the first or paternal surname is Sosa and the second or maternal surname is Girón.
+Haydée Marta Mercedes Sosa Girón (9 July 1935 – 4 October 2009) was an Argentine singer who was popular throughout Latin America and many countries outside the region. With her roots in Argentine folk music, Sosa became one of the preeminent exponents of El nuevo cancionero. She gave voice to songs written by many Latin American songwriters. She was hailed as the "voice of the voiceless ones",  and often called "the conscience of Latin America".
+Sosa performed in venues such as the Lincoln Center in New York City, the Théâtre Mogador in Paris, the Sistine Chapel in Vatican City, as well as sold-out shows in New York's Carnegie Hall and the Roman Colosseum during her final decade of life. Her career spanned four decades and she was the recipient of six Latin Grammy awards (2000, 2003, 2004, 2006, 2009, 2011), in...(rest of response truncated)[39m
+------------------------------
+2026-04-08 01:30:14 - INFO     - openai._base_client:1693 - Retrying request to /chat/completions in 0.399824 seconds
+2026-04-08 01:30:27 - INFO     - httpx:1740 - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 01:30:28 - INFO     - nat.plugins.langchain.agent.tool_calling_agent.agent:110 - 
+------------------------------
+[AGENT]
+[33mAgent input: How many studio albums were published by Mercedes Sosa between 2000 and 2009 (included)? You can use the latest 2022 version of english wikipedia.
+
+<Document source="https://en.wikipedia.org/wiki/Mercedes_Sosa" page=""/>
+In this Spanish name, the first or paternal surname is Sosa and the second or maternal surname is Girón.
+Haydée Marta Mercedes Sosa Girón (9 July 1935 – 4 October 2009) was an Argentine singer who was popular throughout Latin America and many countries outside the region. With her roots in Argentine folk music, Sosa became one of the preeminent exponents of El nuevo cancionero. She gave voice to songs written by many Latin American songwriters. She was hailed as the "voice of the voiceless ones",  and often called "the conscience of Latin America".
+Sosa performed in venues such as the Lincoln Center in New York City, the Théâtre Mogador in Paris, the Sistine Chapel in Vatican City, as well as sold-out shows in New York's Carnegie Hall and the Roman Colosseum during her final decade of life. Her career spanned four decades and she was the recipient of six Latin Grammy awards (2000, 2003, 2004, 2006, 2009, 2011), including a Latin Grammy Lifetime Achievement Award in 2004 and two posthumous Latin Grammy Award for Best Folk Album in 2009 and 2011. She won the Premio Gardel in 2000, the main musical award in Argentina. She served as an ambassador for UNICEF.
+
+
+== Life ==
+Sosa was born on 9 July 1935, in San Miguel de Tucumán, in the northwestern Argentine province of Tucumán, of mestizo ancestry. She was of French, Spanish and Diaguita descent. Her nickname "la negra", which is a common nickname in Argentina for people with darker complexion, is a reference to her indigenous heritage. Her parents, a day laborer and a washerwoman, were Peronists, although they never registered in the party, and she started her career as a singer for the Peronist Party in Tucuman under the name Gladys Osorio. In 1950, at age fifteen, she won a singing competition organized by a local radio station and was given a contract to perform for two months. She recorded her first album, La Voz de la Zafra, in 1959. A performance at the 1965 Cosquín National Folklore Festival—where she was introduced and brought to the stage while sitting in the audience by fellow folk singer Jorge Cafrune— brought her to the attention of the Argentine public. Sosa and her first husband, Manuel Oscar Matus, with whom she had one son, were key players in the mid-60s nueva canción movement (which was called nuevo cancionero in Argentina). Her second record was Canciones con Fundamento, a collection of Argentine folk songs.
+
+Sosa "spent the late 1960s building her audience in Europe and among the cosmopolitan middle class in Buenos Aires, becoming in the process a much bigger star" than her contemporaries. In 1967, Sosa toured the United States and Europe with great success. In later years, she performed and recorded extensively, broadening her repertoire to include material from throughout Latin America.
+In the early 1970s, Sosa released two concept albums in collaboration with composer Ariel Ramírez and lyricist Félix Luna: Cantata Sudamericana and Mujeres Argentinas (Argentine Women). She also recorded a tribute to Chilean musician Violeta Parra in 1971, including what was to become one of Sosa's signature songs, Gracias a la vida. She further popularized of songs written by Milton Nascimento of Brazil and Pablo Milanés and Silvio Rodríguez both from Cuba. Throughout the decade, she released albums such as Hasta la Victoria in 1972 and Traigo un Pueblo en mi Voz in 1973. They featured songs like "Cuando tenga la tierra", written by Ariel Petrocelli and Daniel Toro, which tackles political and social issues like wealth and land inequality. During the 1970s she was a part of two films by the director Leopoldo Torre Nilsson: El Santo de la Espada in 1970 and Güemes, la tierra en armas in 1971, in which she portrayed Juana Azurduy de Padilla, the guerrilla military leader who fought for Argentine independence.
+
+After the military junta of Jorge Videla came to power in 1976, the atmosphere in Argentina grew increasingly oppressive. Sosa faced death threats against both her and her
+</Document>
+
+---
+
+<Document source="https://en.wikipedia.org/wiki/Cantora,_un_Viaje_%C3%8Dntimo" page=""/>
+Cantora, un Viaje Íntimo  (English: Cantora, An Intimate Journey) is a double album by Argentine singer Mercedes Sosa, released on 2009 through Sony Music Argentina. The album features Cantora 1 and Cantora 2, the project is Sosa's final album before her death on October 4, 2009.
+At the 10th Annual Latin Grammy Awards, Cantora 1 was nominated for Album of the Year and won Best Folk Album and Best Recording Package, the latter award went to Alejandro Ros, the art director of the album. Additionally, Sosa won two out of five nominations for the albums at the Gardel Awards 2010, the double album was nominated for Album of the Year and Production of the Year and won Best DVD while both Cantora 1 and Cantora 2 were nominated for Best Female Folk Album, with the former winning the category.
+The double album was a commercial success, being certified platinum by the CAPIF selling more than 200,000 copies in Argentina, Cantora 1 was also certified platinum selling 40,000 copies while Cantora 2 was certified gold selling 20,000 copies. The album also peaked at numbers 22 and 8 at the Top Latin Albums and Latin Pop Albums charts in United States, respectively, being Sosa's only appearances on both charts.
+At documentary film titled Mercedes Sosa, Cantora un viaje íntimo was released on 2009, it was directed by Rodrigo Vila and features the recording process of the album as well as testimonies from the different guest artists that appeared on the project.
+
+
+== Background ==
+The albums were produced by Popi Spatocco, frequent collaborator of Sosa, engineered by Jorge "Portugués" Da Silva and recorded from May 2008 to June 2009 at Estudios Panda and Estudios Ion, both in Buenos Aires, Argentina, the first session took place at Estudios Panda while the rest of the album was recorded at Estudios Ion, the first songs to be recorded were "Agua, Fuego, Tierra y Viento" with Argentine singer Soledad Pastorutti and "Misionera" with Brazilian accordionist Luiz Carlos Borges, the recording of the album was marked by interruptions due to the delicate health condition of Sosa, she would eventually die on October 16, 2009 at age 74, a couple of months following the release of the albums, about Cantora, Spatocco said that "it was like receiving a diploma of honor, she was dedicated to whatever happened because she knew that I had her back".
+
+
+== Content ==
+The album contains a series of duet versions of songs alongside different artists from both Argentina, as well as from other countries such as Mexico, Uruguay, Brazil, Colombia, Spain and Venezuela. The variety of songs included range from songs performed with their original artist to songs performed with artists different than their original performer, many of the artists featured make reprises of their own songs for the album like Gustavo Cerati in the version of Soda Stereo's "Zonas de Promesas", Charly García in the version of Serú Girán's "Desarma y Sangra" and Luis Alberto Spinetta in the version of his song "Barro Tal Vez", while others appear in versions of songs not from their discography, like Shakira, who features in the track "La Maza", originally written and performed by Silvio Rodríguez, and Vicentico who appears the version of Ruben Blades's "Parao". The albums end with a version of the Argentine National Anthem, being the only song in the albums to not feature a particular singer.
+
+
+== Critical reception ==
+
+Mariano Prunes from AllMusic gave both volumes of the album three and a half stars out of five. In his review for Cantora 1 he wrote that "contrary to the quintessential Sosa recordings, Cantora is a fairly subdued affair, with most songs whispered against unobtrusive yet tasteful acoustic arrangements by Poppi Spatocco", also commenting that the production "certainly works very well, as it creates an encompassing sonic texture that helps to render the entire album less dissimilar than it may have been". In the review for Cantora 2 he wrote that both albums as a whole are "a touchi
+</Document>
+
+---
+
+<Document source="https://en.wikipedia.org/wiki/Joan_Baez_discography" page=""/>
+This is a discography for American folk singer and songwriter Joan Baez.
+
+
+== Studio albums ==
+
+
+=== 1959 ===
+"Folksingers 'Round Harvard Square" 1959 - with Bill Wood and Ted Alevizos
+
+
+=== 1960s ===
+
+
+=== 1970s ===
+
+
+=== 1980–present ===
+
+
+== Live albums ==
+
+
+== Soundtrack albums ==
+Sacco & Vanzetti, RCA Victor (1971)
+Carry It On, Vanguard (1971)
+Silent Running, Decca (1972)
+How Sweet the Sound, Razor & Tie (2009)
+
+
+== Compilations ==
+Folksingers 'Round Harvard Square (1959) / Re-Released as The Best of Joan Baez, Squire (1963)#45 POP
+Portrait of Joan Baez (1967) (UK Only)
+Joan Baez On Vanguard (1969) (UK Only) #15 UK
+The First 10 Years, Vanguard (November 1970) #73 US #41 UK #37 CAN
+The Joan Baez Ballad Book, Vanguard (1972) #188 US
+Hits: Greatest and Others, Vanguard (1973) #163 US, #63 Australia
+The Contemporary Ballad Book, Vanguard (1974)
+The Joan Baez Lovesong Album, Vanguard (1976) #205 US
+Best of Joan C. Baez, A&M (1977) #121 US
+The Joan Baez Country Music Album (1979)
+Very Early Joan, Vanguard (1982)
+Joan Baez: Classics, A&M (1986)
+Brothers in Arms, Gold Castle (1991)
+No Woman No Cry, Laserlight (February 1992)
+Rare, Live & Classic (box set), Vanguard (1993)
+The Best of Joan Baez, Vanguard (1995)
+Greatest Hits, A&M (1996)
+Vanguard Sessions: Baez Sings Dylan, Vanguard (1998)
+Imagine, Universal 1998
+Best of Joan Baez: The Millennium Collection, A&M/Universal (1999)
+The Complete A&M Recordings, Universal/A&M (2003)
+Vanguard Visionaries: Joan Baez, Vanguard (2007)
+The Complete Gold Castle Masters (box set), Razor & Tie (2017)
+
+
+== Singles ==
+
+
+== EPs ==
+Silver Dagger & Other Songs, Fontana (1961) UK
+With God on Our Side, Fontana (1963) UK
+Don't Think Twice, It's All Right, Fontana (1963) UK
+Luv Is the Foundation w/ Rocker-T (2009) US
+
+
+== Video albums ==
+In Concert, Pioneer (VHS, Laserdisc 1990)
+Live at Sing Sing, NY 1972 (w/ B.B. King),  (DVD 2004)
+Three Voices: Live in Concert (1988 concert w/ Konstantin Wecker & Mercedes Sosa), (DVD 2004)
+How Sweet the Sound, American Masters/Razor & Tie (DVD 2009)
+Golden Hits: Live Collection, Blueline (DVD 2013)
+Oh Freedom: Live in London, Hudson Street (DVD 2014)
+75th Birthday Celebration, Razor & Tie (DVD 2016)
+
+
+== Contributions ==
+Hard Rain by Bob Dylan (1976) - guitar, background vocals
+4 Songs From Renaldo and Clara EP by Bob Dylan (1978) - vocals on "Never Let Me Go"
+The Butterfly Tree by Julia Butterfly Hill, Joan Baez, Joy Carlin, Berkeley Symphony Orchestra & Kent Nagano (2002) - vocals
+The Bootleg Series Vol. 5: Bob Dylan Live 1975, The Rolling Thunder Revue (2002) - vocals, acoustic guitar & percussion on 4 songs
+The Bootleg Series Vol. 6: Bob Dylan Live 1964, Concert at Philharmonic Hall (2004) - vocals on 4 songs
+Corazón libre by Mercedes Sosa (2005) - cover art
+Born to the Breed: A Tribute to Judy Collins (2008) - "Since You've Asked"
+Journey to the New World by Sharon Isbin, Joan Baez & Mark O'Connor (2009) - "Joan Baez Suite Op. 144" & "Go 'Way from My Window"
+Tune In, Turn Up, Sing Out by San Francisco Gay Men's Chorus (2009) - "Swingin with the Saints" & "Imagine"
+Bob Dylan – The Rolling Thunder Revue: The 1975 Live Recordings (2019) - vocals, acoustic guitar & percussion on 12 songs
+Als teus ulls by Mario Muñoz feat. Lluís Llach, Gemma Humet & Joan Baez (2019) - single 
+No Kings by Jesse Welles (2025) - vocals 
+
+
+== References ==
+
+
+== External links ==
+Joan Baez discography at Discogs
+</Document>
+[36mAgent's thoughts: 
+content='' additional_kwargs={} response_metadata={'model_provider': 'openai', 'finish_reason': 'tool_calls', 'model_name': 'qwen3.5:27b', 'system_fingerprint': 'fp_ollama'} id='lc_run--019d6b90-f3f1-7141-8264-7e627085d9db' tool_calls=[{'name': 'fetch_url', 'args': {'url': 'https://en.wikipedia.org/wiki/Mercedes_Sosa_discography'}, 'id': 'call_eq1awssh', 'type': 'tool_call'}] invalid_tool_calls=[] usage_metadata={'input_tokens': 7047, 'output_tokens': 40, 'total_tokens': 7087, 'input_token_details': {}, 'output_token_details': {}} tool_call_chunks=[{'name': 'fetch_url', 'args': '{"url":"https://en.wikipedia.org/wiki/Mercedes_Sosa_discography"}', 'id': 'call_eq1awssh', 'index': 0, 'type': 'tool_call_chunk'}] chunk_position='last'[39m
+------------------------------
+2026-04-08 01:30:28 - INFO     - nat.plugins.langchain.agent.base:221 - 
+------------------------------
+[AGENT]
+[37mCalling tools: ['fetch_url']
+[33mTool's input: content='' additional_kwargs={} response_metadata={'model_provider': 'openai', 'finish_reason': 'tool_calls', 'model_name': 'qwen3.5:27b', 'system_fingerprint': 'fp_ollama'} id='lc_run--019d6b90-f3f1-7141-8264-7e627085d9db' tool_calls=[{'name': 'fetch_url', 'args': {'url': 'https://en.wikipedia.org/wiki/Mercedes_Sosa_discography'}, 'id': 'call_eq1awssh', 'type': 'tool_call'}] invalid_tool_calls=[] usage_metadata={'input_tokens': 7047, 'output_tokens': 40, 'total_tokens': 7087, 'input_token_details': {}, 'output_token_details': {}} tool_call_chunks=[{'name': 'fetch_url', 'args': '{"url":"https://en.wikipedia.org/wiki/Mercedes_Sosa_discography"}', 'id': 'call_eq1awssh', 'index': 0, 'type': 'tool_call_chunk'}] chunk_position='last'
+[36mTool's response: 
+Error fetching https://en.wikipedia.org/wiki/Mercedes_Sosa_discography: HTTPError: 404 Client Error: Not Found for url: https://en.wikipedia.org/wiki/Mercedes_Sosa_discography[39m
+------------------------------
+2026-04-08 01:30:41 - INFO     - httpx:1740 - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 01:30:41 - INFO     - nat.plugins.langchain.agent.tool_calling_agent.agent:110 - 
+------------------------------
+[AGENT]
+[33mAgent input: How many studio albums were published by Mercedes Sosa between 2000 and 2009 (included)? You can use the latest 2022 version of english wikipedia.
+
+<Document source="https://en.wikipedia.org/wiki/Mercedes_Sosa" page=""/>
+In this Spanish name, the first or paternal surname is Sosa and the second or maternal surname is Girón.
+Haydée Marta Mercedes Sosa Girón (9 July 1935 – 4 October 2009) was an Argentine singer who was popular throughout Latin America and many countries outside the region. With her roots in Argentine folk music, Sosa became one of the preeminent exponents of El nuevo cancionero. She gave voice to songs written by many Latin American songwriters. She was hailed as the "voice of the voiceless ones",  and often called "the conscience of Latin America".
+Sosa performed in venues such as the Lincoln Center in New York City, the Théâtre Mogador in Paris, the Sistine Chapel in Vatican City, as well as sold-out shows in New York's Carnegie Hall and the Roman Colosseum during her final decade of life. Her career spanned four decades and she was the recipient of six Latin Grammy awards (2000, 2003, 2004, 2006, 2009, 2011), including a Latin Grammy Lifetime Achievement Award in 2004 and two posthumous Latin Grammy Award for Best Folk Album in 2009 and 2011. She won the Premio Gardel in 2000, the main musical award in Argentina. She served as an ambassador for UNICEF.
+
+
+== Life ==
+Sosa was born on 9 July 1935, in San Miguel de Tucumán, in the northwestern Argentine province of Tucumán, of mestizo ancestry. She was of French, Spanish and Diaguita descent. Her nickname "la negra", which is a common nickname in Argentina for people with darker complexion, is a reference to her indigenous heritage. Her parents, a day laborer and a washerwoman, were Peronists, although they never registered in the party, and she started her career as a singer for the Peronist Party in Tucuman under the name Gladys Osorio. In 1950, at age fifteen, she won a singing competition organized by a local radio station and was given a contract to perform for two months. She recorded her first album, La Voz de la Zafra, in 1959. A performance at the 1965 Cosquín National Folklore Festival—where she was introduced and brought to the stage while sitting in the audience by fellow folk singer Jorge Cafrune— brought her to the attention of the Argentine public. Sosa and her first husband, Manuel Oscar Matus, with whom she had one son, were key players in the mid-60s nueva canción movement (which was called nuevo cancionero in Argentina). Her second record was Canciones con Fundamento, a collection of Argentine folk songs.
+
+Sosa "spent the late 1960s building her audience in Europe and among the cosmopolitan middle class in Buenos Aires, becoming in the process a much bigger star" than her contemporaries. In 1967, Sosa toured the United States and Europe with great success. In later years, she performed and recorded extensively, broadening her repertoire to include material from throughout Latin America.
+In the early 1970s, Sosa released two concept albums in collaboration with composer Ariel Ramírez and lyricist Félix Luna: Cantata Sudamericana and Mujeres Argentinas (Argentine Women). She also recorded a tribute to Chilean musician Violeta Parra in 1971, including what was to become one of Sosa's signature songs, Gracias a la vida. She further popularized of songs written by Milton Nascimento of Brazil and Pablo Milanés and Silvio Rodríguez both from Cuba. Throughout the decade, she released albums such as Hasta la Victoria in 1972 and Traigo un Pueblo en mi Voz in 1973. They featured songs like "Cuando tenga la tierra", written by Ariel Petrocelli and Daniel Toro, which tackles political and social issues like wealth and land inequality. During the 1970s she was a part of two films by the director Leopoldo Torre Nilsson: El Santo de la Espada in 1970 and Güemes, la tierra en armas in 1971, in which she portrayed Juana Azurduy de Padilla, the guerrilla military leader who fought for Argentine independence.
+
+After the military junta of Jorge Videla came to power in 1976, the atmosphere in Argentina grew increasingly oppressive. Sosa faced death threats against both her and her
+</Document>
+
+---
+
+<Document source="https://en.wikipedia.org/wiki/Cantora,_un_Viaje_%C3%8Dntimo" page=""/>
+Cantora, un Viaje Íntimo  (English: Cantora, An Intimate Journey) is a double album by Argentine singer Mercedes Sosa, released on 2009 through Sony Music Argentina. The album features Cantora 1 and Cantora 2, the project is Sosa's final album before her death on October 4, 2009.
+At the 10th Annual Latin Grammy Awards, Cantora 1 was nominated for Album of the Year and won Best Folk Album and Best Recording Package, the latter award went to Alejandro Ros, the art director of the album. Additionally, Sosa won two out of five nominations for the albums at the Gardel Awards 2010, the double album was nominated for Album of the Year and Production of the Year and won Best DVD while both Cantora 1 and Cantora 2 were nominated for Best Female Folk Album, with the former winning the category.
+The double album was a commercial success, being certified platinum by the CAPIF selling more than 200,000 copies in Argentina, Cantora 1 was also certified platinum selling 40,000 copies while Cantora 2 was certified gold selling 20,000 copies. The album also peaked at numbers 22 and 8 at the Top Latin Albums and Latin Pop Albums charts in United States, respectively, being Sosa's only appearances on both charts.
+At documentary film titled Mercedes Sosa, Cantora un viaje íntimo was released on 2009, it was directed by Rodrigo Vila and features the recording process of the album as well as testimonies from the different guest artists that appeared on the project.
+
+
+== Background ==
+The albums were produced by Popi Spatocco, frequent collaborator of Sosa, engineered by Jorge "Portugués" Da Silva and recorded from May 2008 to June 2009 at Estudios Panda and Estudios Ion, both in Buenos Aires, Argentina, the first session took place at Estudios Panda while the rest of the album was recorded at Estudios Ion, the first songs to be recorded were "Agua, Fuego, Tierra y Viento" with Argentine singer Soledad Pastorutti and "Misionera" with Brazilian accordionist Luiz Carlos Borges, the recording of the album was marked by interruptions due to the delicate health condition of Sosa, she would eventually die on October 16, 2009 at age 74, a couple of months following the release of the albums, about Cantora, Spatocco said that "it was like receiving a diploma of honor, she was dedicated to whatever happened because she knew that I had her back".
+
+
+== Content ==
+The album contains a series of duet versions of songs alongside different artists from both Argentina, as well as from other countries such as Mexico, Uruguay, Brazil, Colombia, Spain and Venezuela. The variety of songs included range from songs performed with their original artist to songs performed with artists different than their original performer, many of the artists featured make reprises of their own songs for the album like Gustavo Cerati in the version of Soda Stereo's "Zonas de Promesas", Charly García in the version of Serú Girán's "Desarma y Sangra" and Luis Alberto Spinetta in the version of his song "Barro Tal Vez", while others appear in versions of songs not from their discography, like Shakira, who features in the track "La Maza", originally written and performed by Silvio Rodríguez, and Vicentico who appears the version of Ruben Blades's "Parao". The albums end with a version of the Argentine National Anthem, being the only song in the albums to not feature a particular singer.
+
+
+== Critical reception ==
+
+Mariano Prunes from AllMusic gave both volumes of the album three and a half stars out of five. In his review for Cantora 1 he wrote that "contrary to the quintessential Sosa recordings, Cantora is a fairly subdued affair, with most songs whispered against unobtrusive yet tasteful acoustic arrangements by Poppi Spatocco", also commenting that the production "certainly works very well, as it creates an encompassing sonic texture that helps to render the entire album less dissimilar than it may have been". In the review for Cantora 2 he wrote that both albums as a whole are "a touchi
+</Document>
+
+---
+
+<Document source="https://en.wikipedia.org/wiki/Joan_Baez_discography" page=""/>
+This is a discography for American folk singer and songwriter Joan Baez.
+
+
+== Studio albums ==
+
+
+=== 1959 ===
+"Folksingers 'Round Harvard Square" 1959 - with Bill Wood and Ted Alevizos
+
+
+=== 1960s ===
+
+
+=== 1970s ===
+
+
+=== 1980–present ===
+
+
+== Live albums ==
+
+
+== Soundtrack albums ==
+Sacco & Vanzetti, RCA Victor (1971)
+Carry It On, Vanguard (1971)
+Silent Running, Decca (1972)
+How Sweet the Sound, Razor & Tie (2009)
+
+
+== Compilations ==
+Folksingers 'Round Harvard Square (1959) / Re-Released as The Best of Joan Baez, Squire (1963)#45 POP
+Portrait of Joan Baez (1967) (UK Only)
+Joan Baez On Vanguard (1969) (UK Only) #15 UK
+The First 10 Years, Vanguard (November 1970) #73 US #41 UK #37 CAN
+The Joan Baez Ballad Book, Vanguard (1972) #188 US
+Hits: Greatest and Others, Vanguard (1973) #163 US, #63 Australia
+The Contemporary Ballad Book, Vanguard (1974)
+The Joan Baez Lovesong Album, Vanguard (1976) #205 US
+Best of Joan C. Baez, A&M (1977) #121 US
+The Joan Baez Country Music Album (1979)
+Very Early Joan, Vanguard (1982)
+Joan Baez: Classics, A&M (1986)
+Brothers in Arms, Gold Castle (1991)
+No Woman No Cry, Laserlight (February 1992)
+Rare, Live & Classic (box set), Vanguard (1993)
+The Best of Joan Baez, Vanguard (1995)
+Greatest Hits, A&M (1996)
+Vanguard Sessions: Baez Sings Dylan, Vanguard (1998)
+Imagine, Universal 1998
+Best of Joan Baez: The Millennium Collection, A&M/Universal (1999)
+The Complete A&M Recordings, Universal/A&M (2003)
+Vanguard Visionaries: Joan Baez, Vanguard (2007)
+The Complete Gold Castle Masters (box set), Razor & Tie (2017)
+
+
+== Singles ==
+
+
+== EPs ==
+Silver Dagger & Other Songs, Fontana (1961) UK
+With God on Our Side, Fontana (1963) UK
+Don't Think Twice, It's All Right, Fontana (1963) UK
+Luv Is the Foundation w/ Rocker-T (2009) US
+
+
+== Video albums ==
+In Concert, Pioneer (VHS, Laserdisc 1990)
+Live at Sing Sing, NY 1972 (w/ B.B. King),  (DVD 2004)
+Three Voices: Live in Concert (1988 concert w/ Konstantin Wecker & Mercedes Sosa), (DVD 2004)
+How Sweet the Sound, American Masters/Razor & Tie (DVD 2009)
+Golden Hits: Live Collection, Blueline (DVD 2013)
+Oh Freedom: Live in London, Hudson Street (DVD 2014)
+75th Birthday Celebration, Razor & Tie (DVD 2016)
+
+
+== Contributions ==
+Hard Rain by Bob Dylan (1976) - guitar, background vocals
+4 Songs From Renaldo and Clara EP by Bob Dylan (1978) - vocals on "Never Let Me Go"
+The Butterfly Tree by Julia Butterfly Hill, Joan Baez, Joy Carlin, Berkeley Symphony Orchestra & Kent Nagano (2002) - vocals
+The Bootleg Series Vol. 5: Bob Dylan Live 1975, The Rolling Thunder Revue (2002) - vocals, acoustic guitar & percussion on 4 songs
+The Bootleg Series Vol. 6: Bob Dylan Live 1964, Concert at Philharmonic Hall (2004) - vocals on 4 songs
+Corazón libre by Mercedes Sosa (2005) - cover art
+Born to the Breed: A Tribute to Judy Collins (2008) - "Since You've Asked"
+Journey to the New World by Sharon Isbin, Joan Baez & Mark O'Connor (2009) - "Joan Baez Suite Op. 144" & "Go 'Way from My Window"
+Tune In, Turn Up, Sing Out by San Francisco Gay Men's Chorus (2009) - "Swingin with the Saints" & "Imagine"
+Bob Dylan – The Rolling Thunder Revue: The 1975 Live Recordings (2019) - vocals, acoustic guitar & percussion on 12 songs
+Als teus ulls by Mario Muñoz feat. Lluís Llach, Gemma Humet & Joan Baez (2019) - single 
+No Kings by Jesse Welles (2025) - vocals 
+
+
+== References ==
+
+
+== External links ==
+Joan Baez discography at Discogs
+</Document>
+
+Error fetching https://en.wikipedia.org/wiki/Mercedes_Sosa_discography: HTTPError: 404 Client Error: Not Found for url: https://en.wikipedia.org/wiki/Mercedes_Sosa_discography
+[36mAgent's thoughts: 
+content='' additional_kwargs={} response_metadata={'model_provider': 'openai', 'finish_reason': 'tool_calls', 'model_name': 'qwen3.5:27b', 'system_fingerprint': 'fp_ollama'} id='lc_run--019d6b92-1254-7653-a8ab-3d7d0d6727f5' tool_calls=[{'name': 'fetch_url', 'args': {'url': 'https://en.wikipedia.org/wiki/Mercedes_Sosa'}, 'id': 'call_7k52kzpq', 'type': 'tool_call'}] invalid_tool_calls=[] usage_metadata={'input_tokens': 7146, 'output_tokens': 38, 'total_tokens': 7184, 'input_token_details': {}, 'output_token_details': {}} tool_call_chunks=[{'name': 'fetch_url', 'args': '{"url":"https://en.wikipedia.org/wiki/Mercedes_Sosa"}', 'id': 'call_7k52kzpq', 'index': 0, 'type': 'tool_call_chunk'}] chunk_position='last'[39m
+------------------------------
+2026-04-08 01:30:42 - INFO     - nat.plugins.langchain.agent.base:221 - 
+------------------------------
+[AGENT]
+[37mCalling tools: ['fetch_url']
+[33mTool's input: content='' additional_kwargs={} response_metadata={'model_provider': 'openai', 'finish_reason': 'tool_calls', 'model_name': 'qwen3.5:27b', 'system_fingerprint': 'fp_ollama'} id='lc_run--019d6b92-1254-7653-a8ab-3d7d0d6727f5' tool_calls=[{'name': 'fetch_url', 'args': {'url': 'https://en.wikipedia.org/wiki/Mercedes_Sosa'}, 'id': 'call_7k52kzpq', 'type': 'tool_call'}] invalid_tool_calls=[] usage_metadata={'input_tokens': 7146, 'output_tokens': 38, 'total_tokens': 7184, 'input_token_details': {}, 'output_token_details': {}} tool_call_chunks=[{'name': 'fetch_url', 'args': '{"url":"https://en.wikipedia.org/wiki/Mercedes_Sosa"}', 'id': 'call_7k52kzpq', 'index': 0, 'type': 'tool_call_chunk'}] chunk_position='last'
+[36mTool's response: 
+Mercedes Sosa - Wikipedia
+Jump to content
+From Wikipedia, the free encyclopedia
+Argentine singer (1935–2009)
+Not to be confused with
+Mercedes Sola
+.
+In this
+Spanish name
+, the first or paternal surname is
+Sosa
+and the second or maternal surname is Girón.
+Mercedes Sosa
+Portrait by
+Annemarie Heinrich
+, 1960s
+Born
+Haydée Marta Mercedes Sosa Girón
+(
+1935-07-09
+)
+9 July 1935
+San Miguel de Tucumán
+, Tucumán, Argentina
+Died
+4 October 2009
+(2009-10-04)
+(aged 74)
+Buenos Aires
+, Argentina
+Occupation
+Singer
+Years active
+1950–2009
+Musical career
+Genres
+Folk
+nueva canción
+Instruments
+Vocals
+Musical artist
+Haydée Marta Mercedes Sosa Girón
+(9 July 1935
+[
+1
+]
+– 4 October 2009) was an Argentine singer who was popular throughout
+Latin America
+and many countries outside the region. With her roots in
+Argentine folk music
+, Sosa became one of the preeminent exponents of
+El nuevo cancionero
+. She gave voice to songs written by many Latin American songwriters. She was hailed as the "voice of the voiceless on...(rest of response truncated)[39m
+------------------------------
+2026-04-08 01:30:59 - INFO:     ::1:52472 - "GET /health HTTP/1.1" 200 OK
+2026-04-08 01:30:59 - INFO:     Shutting down
+2026-04-08 01:30:59 - INFO:     Waiting for background tasks to complete. (CTRL+C to force quit)
+2026-04-08 01:31:04 - INFO:     Finished server process [83666]
+2026-04-08 01:31:04 - INFO     - nat.front_ends.fastapi.fastapi_front_end_plugin:253 - Cancelling periodic cleanup task.
+2026-04-08 01:31:04 - INFO     - distributed.scheduler:5613 - Client Client-aa161670-330b-11f1-86d2-89256f4e90e4 requests to cancel 1 keys
+2026-04-08 01:31:04 - INFO     - distributed.scheduler:5635 - Scheduler cancels key periodic_cleanup-206e7e18b4c1991e3852d1b4430029eb.  Force=True
+2026-04-08 01:31:04 - INFO     - distributed.scheduler:5998 - Remove client Client-aa161670-330b-11f1-86d2-89256f4e90e4
+2026-04-08 01:31:04 - INFO     - distributed.core:908 - Received 'close-stream' from tcp://127.0.0.1:52362; closing.
+2026-04-08 01:31:04 - INFO     - distributed.scheduler:5998 - Remove client Client-aa161670-330b-11f1-86d2-89256f4e90e4
+2026-04-08 01:31:04 - INFO     - distributed.scheduler:5990 - Close client connection: Client-aa161670-330b-11f1-86d2-89256f4e90e4
+2026-04-08 01:31:04 - INFO     - distributed.scheduler:7609 - Retire worker addresses (stimulus_id='retire-workers-1775626264.3805') (0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10)
+2026-04-08 01:31:04 - INFO     - distributed.nanny:611 - Closing Nanny at 'tcp://127.0.0.1:52305'. Reason: nanny-close
+2026-04-08 01:31:04 - INFO     - distributed.nanny:858 - Nanny asking worker to close. Reason: nanny-close
+2026-04-08 01:31:04 - INFO     - distributed.nanny:611 - Closing Nanny at 'tcp://127.0.0.1:52306'. Reason: nanny-close
+2026-04-08 01:31:04 - INFO     - distributed.nanny:858 - Nanny asking worker to close. Reason: nanny-close
+2026-04-08 01:31:04 - INFO     - distributed.nanny:611 - Closing Nanny at 'tcp://127.0.0.1:52307'. Reason: nanny-close
+2026-04-08 01:31:04 - INFO     - distributed.nanny:858 - Nanny asking worker to close. Reason: nanny-close
+2026-04-08 01:31:04 - INFO     - distributed.nanny:611 - Closing Nanny at 'tcp://127.0.0.1:52308'. Reason: nanny-close
+2026-04-08 01:31:04 - INFO     - distributed.nanny:858 - Nanny asking worker to close. Reason: nanny-close
+2026-04-08 01:31:04 - INFO     - distributed.nanny:611 - Closing Nanny at 'tcp://127.0.0.1:52309'. Reason: nanny-close
+2026-04-08 01:31:04 - INFO     - distributed.nanny:858 - Nanny asking worker to close. Reason: nanny-close
+2026-04-08 01:31:04 - INFO     - distributed.nanny:611 - Closing Nanny at 'tcp://127.0.0.1:52310'. Reason: nanny-close
+2026-04-08 01:31:04 - INFO     - distributed.nanny:858 - Nanny asking worker to close. Reason: nanny-close
+2026-04-08 01:31:04 - INFO     - distributed.nanny:611 - Closing Nanny at 'tcp://127.0.0.1:52311'. Reason: nanny-close
+2026-04-08 01:31:04 - INFO     - distributed.nanny:858 - Nanny asking worker to close. Reason: nanny-close
+2026-04-08 01:31:04 - INFO     - distributed.nanny:611 - Closing Nanny at 'tcp://127.0.0.1:52312'. Reason: nanny-close
+2026-04-08 01:31:04 - INFO     - distributed.nanny:858 - Nanny asking worker to close. Reason: nanny-close
+2026-04-08 01:31:04 - INFO     - distributed.nanny:611 - Closing Nanny at 'tcp://127.0.0.1:52313'. Reason: nanny-close
+2026-04-08 01:31:04 - INFO     - distributed.nanny:858 - Nanny asking worker to close. Reason: nanny-close
+2026-04-08 01:31:04 - INFO     - distributed.nanny:611 - Closing Nanny at 'tcp://127.0.0.1:52314'. Reason: nanny-close
+2026-04-08 01:31:04 - INFO     - distributed.nanny:858 - Nanny asking worker to close. Reason: nanny-close
+2026-04-08 01:31:04 - INFO     - distributed.nanny:611 - Closing Nanny at 'tcp://127.0.0.1:52315'. Reason: nanny-close
+2026-04-08 01:31:04 - INFO     - distributed.nanny:858 - Nanny asking worker to close. Reason: nanny-close
+2026-04-08 01:31:04 - INFO     - distributed.core:908 - Received 'close-stream' from tcp://127.0.0.1:52335; closing.
+2026-04-08 01:31:04 - INFO     - distributed.core:908 - Received 'close-stream' from tcp://127.0.0.1:52358; closing.
+2026-04-08 01:31:04 - INFO     - distributed.core:908 - Received 'close-stream' from tcp://127.0.0.1:52343; closing.
+2026-04-08 01:31:04 - INFO     - distributed.core:908 - Received 'close-stream' from tcp://127.0.0.1:52338; closing.
+2026-04-08 01:31:04 - INFO     - distributed.scheduler:5439 - Remove worker addr: tcp://127.0.0.1:52330 name: 1 (stimulus_id='handle-worker-cleanup-1775626264.385935')
+2026-04-08 01:31:04 - INFO     - distributed.scheduler:5439 - Remove worker addr: tcp://127.0.0.1:52354 name: 2 (stimulus_id='handle-worker-cleanup-1775626264.386231')
+2026-04-08 01:31:04 - INFO     - distributed.scheduler:5439 - Remove worker addr: tcp://127.0.0.1:52339 name: 3 (stimulus_id='handle-worker-cleanup-1775626264.386366')
+2026-04-08 01:31:04 - INFO     - distributed.scheduler:5439 - Remove worker addr: tcp://127.0.0.1:52333 name: 4 (stimulus_id='handle-worker-cleanup-1775626264.386453')
+2026-04-08 01:31:04 - INFO     - distributed.core:908 - Received 'close-stream' from tcp://127.0.0.1:52346; closing.
+2026-04-08 01:31:04 - INFO     - distributed.core:908 - Received 'close-stream' from tcp://127.0.0.1:52356; closing.
+2026-04-08 01:31:04 - INFO     - distributed.scheduler:5439 - Remove worker addr: tcp://127.0.0.1:52344 name: 5 (stimulus_id='handle-worker-cleanup-1775626264.387342')
+2026-04-08 01:31:04 - INFO     - distributed.scheduler:5439 - Remove worker addr: tcp://127.0.0.1:52353 name: 7 (stimulus_id='handle-worker-cleanup-1775626264.387522')
+2026-04-08 01:31:04 - INFO     - distributed.core:908 - Received 'close-stream' from tcp://127.0.0.1:52361; closing.
+2026-04-08 01:31:04 - INFO     - distributed.core:908 - Received 'close-stream' from tcp://127.0.0.1:52352; closing.
+2026-04-08 01:31:04 - INFO     - distributed.scheduler:5439 - Remove worker addr: tcp://127.0.0.1:52359 name: 6 (stimulus_id='handle-worker-cleanup-1775626264.388542')
+2026-04-08 01:31:04 - INFO     - distributed.scheduler:5439 - Remove worker addr: tcp://127.0.0.1:52350 name: 8 (stimulus_id='handle-worker-cleanup-1775626264.388683')
+2026-04-08 01:31:04 - INFO     - distributed.core:908 - Received 'close-stream' from tcp://127.0.0.1:52341; closing.
+2026-04-08 01:31:04 - INFO     - distributed.core:908 - Received 'close-stream' from tcp://127.0.0.1:52349; closing.
+2026-04-08 01:31:04,497 - distributed.worker - ERROR - Failed to communicate with scheduler during heartbeat.
+Traceback (most recent call last):
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/distributed/comm/tcp.py", line 226, in read
+    frames_nosplit_nbytes_bin = await stream.read_bytes(fmt_size)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tornado.iostream.StreamClosedError: Stream is closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/distributed/worker.py", line 1273, in heartbeat
+    response = await retry_operation(
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/distributed/utils_comm.py", line 416, in retry_operation
+    return await retry(
+           ^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/distributed/utils_comm.py", line 395, in retry
+    return await coro()
+           ^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/distributed/core.py", line 1259, in send_recv_from_rpc
+    return await send_recv(comm=comm, op=key, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/distributed/core.py", line 1018, in send_recv
+    response = await comm.read(deserializers=deserializers)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/distributed/comm/tcp.py", line 237, in read
+    convert_stream_closed_error(self, e)
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/distributed/comm/tcp.py", line 137, in convert_stream_closed_error
+    raise CommClosedError(f"in {obj}: {exc}") from exc
+distributed.comm.core.CommClosedError: in <TCP (closed) ConnectionPool.heartbeat_worker local=tcp://127.0.0.1:52375 remote=tcp://127.0.0.1:52302>: Stream is closed
+2026-04-08 01:31:04 - INFO     - distributed.batched:122 - Batched Comm Closed <TCP (closed) Scheduler connection to worker local=tcp://127.0.0.1:52302 remote=tcp://127.0.0.1:52346>
+Traceback (most recent call last):
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/distributed/batched.py", line 115, in _background_send
+    nbytes = yield coro
+             ^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/tornado/gen.py", line 783, in run
+    value = future.result()
+            ^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/asyncio/futures.py", line 202, in result
+    raise self._exception.with_traceback(self._exception_tb)
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/asyncio/tasks.py", line 314, in __step_run_and_handle_result
+    result = coro.send(None)
+             ^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/distributed/comm/tcp.py", line 263, in write
+    raise CommClosedError()
+distributed.comm.core.CommClosedError
+2026-04-08 01:31:04 - INFO     - distributed.batched:122 - Batched Comm Closed <TCP (closed) Scheduler connection to worker local=tcp://127.0.0.1:52302 remote=tcp://127.0.0.1:52352>
+Traceback (most recent call last):
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/distributed/comm/tcp.py", line 298, in write
+    raise StreamClosedError()
+tornado.iostream.StreamClosedError: Stream is closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/distributed/batched.py", line 115, in _background_send
+    nbytes = yield coro
+             ^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/tornado/gen.py", line 783, in run
+    value = future.result()
+            ^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/asyncio/futures.py", line 202, in result
+    raise self._exception.with_traceback(self._exception_tb)
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/asyncio/tasks.py", line 314, in __step_run_and_handle_result
+    result = coro.send(None)
+             ^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/distributed/comm/tcp.py", line 308, in write
+    convert_stream_closed_error(self, e)
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/distributed/comm/tcp.py", line 137, in convert_stream_closed_error
+    raise CommClosedError(f"in {obj}: {exc}") from exc
+distributed.comm.core.CommClosedError: in <TCP (closed) Scheduler connection to worker local=tcp://127.0.0.1:52302 remote=tcp://127.0.0.1:52352>: Stream is closed
+2026-04-08 01:31:04 - INFO     - distributed.batched:122 - Batched Comm Closed <TCP (closed) Scheduler connection to worker local=tcp://127.0.0.1:52302 remote=tcp://127.0.0.1:52356>
+Traceback (most recent call last):
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/distributed/batched.py", line 115, in _background_send
+    nbytes = yield coro
+             ^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/tornado/gen.py", line 783, in run
+    value = future.result()
+            ^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/asyncio/futures.py", line 202, in result
+    raise self._exception.with_traceback(self._exception_tb)
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/asyncio/tasks.py", line 314, in __step_run_and_handle_result
+    result = coro.send(None)
+             ^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/distributed/comm/tcp.py", line 263, in write
+    raise CommClosedError()
+distributed.comm.core.CommClosedError
+2026-04-08 01:31:04 - INFO     - distributed.batched:122 - Batched Comm Closed <TCP (closed) Scheduler connection to worker local=tcp://127.0.0.1:52302 remote=tcp://127.0.0.1:52361>
+Traceback (most recent call last):
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/distributed/comm/tcp.py", line 298, in write
+    raise StreamClosedError()
+tornado.iostream.StreamClosedError: Stream is closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/distributed/batched.py", line 115, in _background_send
+    nbytes = yield coro
+             ^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/tornado/gen.py", line 783, in run
+    value = future.result()
+            ^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/asyncio/futures.py", line 202, in result
+    raise self._exception.with_traceback(self._exception_tb)
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/asyncio/tasks.py", line 314, in __step_run_and_handle_result
+    result = coro.send(None)
+             ^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/distributed/comm/tcp.py", line 308, in write
+    convert_stream_closed_error(self, e)
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/distributed/comm/tcp.py", line 137, in convert_stream_closed_error
+    raise CommClosedError(f"in {obj}: {exc}") from exc
+distributed.comm.core.CommClosedError: in <TCP (closed) Scheduler connection to worker local=tcp://127.0.0.1:52302 remote=tcp://127.0.0.1:52361>: Stream is closed
+2026-04-08 01:31:04 - INFO     - distributed.scheduler:5439 - Remove worker addr: tcp://127.0.0.1:52336 name: 9 (stimulus_id='handle-worker-cleanup-1775626264.516296')
+2026-04-08 01:31:04 - INFO     - distributed.scheduler:5439 - Remove worker addr: tcp://127.0.0.1:52347 name: 10 (stimulus_id='handle-worker-cleanup-1775626264.5169501')
+2026-04-08 01:31:04 - INFO     - distributed.core:908 - Received 'close-stream' from tcp://127.0.0.1:52332; closing.
+2026-04-08 01:31:04 - INFO     - distributed.scheduler:5439 - Remove worker addr: tcp://127.0.0.1:52329 name: 0 (stimulus_id='handle-worker-cleanup-1775626264.5241568')
+2026-04-08 01:31:04 - INFO     - distributed.scheduler:5577 - Lost all workers
+2026-04-08 01:31:04 - INFO     - distributed.nanny:626 - Nanny at 'tcp://127.0.0.1:52314' closed.
+2026-04-08 01:31:04 - INFO     - distributed.nanny:626 - Nanny at 'tcp://127.0.0.1:52306' closed.
+2026-04-08 01:31:04 - INFO     - distributed.nanny:626 - Nanny at 'tcp://127.0.0.1:52309' closed.
+2026-04-08 01:31:04 - INFO     - distributed.nanny:626 - Nanny at 'tcp://127.0.0.1:52313' closed.
+2026-04-08 01:31:04 - INFO     - distributed.nanny:626 - Nanny at 'tcp://127.0.0.1:52312' closed.
+2026-04-08 01:31:04 - INFO     - distributed.nanny:626 - Nanny at 'tcp://127.0.0.1:52308' closed.
+2026-04-08 01:31:04 - INFO     - distributed.nanny:626 - Nanny at 'tcp://127.0.0.1:52315' closed.
+2026-04-08 01:31:04 - INFO     - distributed.nanny:626 - Nanny at 'tcp://127.0.0.1:52310' closed.
+2026-04-08 01:31:04 - INFO     - distributed.nanny:626 - Nanny at 'tcp://127.0.0.1:52307' closed.
+2026-04-08 01:31:04 - INFO     - distributed.nanny:626 - Nanny at 'tcp://127.0.0.1:52311' closed.
+2026-04-08 01:31:04 - INFO     - distributed.nanny:626 - Nanny at 'tcp://127.0.0.1:52305' closed.
+2026-04-08 01:31:04 - INFO     - distributed.scheduler:4338 - Closing scheduler. Reason: unknown
+2026-04-08 01:31:04 - INFO     - distributed.scheduler:4366 - Scheduler closing all comms
+[0m[0m2026-04-08 01:31:04 - ERROR:    Traceback (most recent call last):
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/nat/plugins/langchain/llm.py", line 234, in openai_langchain
+    yield _patch_llm_based_on_config(client, llm_config)
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/nat/builder/workflow_builder.py", line 1620, in from_config
+    yield builder
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/nat/front_ends/fastapi/fastapi_front_end_plugin_worker.py", line 113, in lifespan
+    yield
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/starlette/routing.py", line 701, in lifespan
+    await receive()
+GeneratorExit
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/starlette/routing.py", line 694, in lifespan
+    async with self.lifespan_context(app) as maybe_state:
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/contextlib.py", line 231, in __aexit__
+    await self.gen.athrow(value)
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/nat/front_ends/fastapi/fastapi_front_end_plugin_worker.py", line 109, in lifespan
+    async with WorkflowBuilder.from_config(self.config) as builder:
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/contextlib.py", line 231, in __aexit__
+    await self.gen.athrow(value)
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/nat/builder/workflow_builder.py", line 1618, in from_config
+    async with cls(general_config=config.general) as builder:
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/nat/builder/workflow_builder.py", line 445, in __aexit__
+    await self._exit_stack.__aexit__(*exc_details)
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/contextlib.py", line 754, in __aexit__
+    raise exc_details[1]
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/contextlib.py", line 737, in __aexit__
+    cb_suppress = await cb(*exc_details)
+                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/contextlib.py", line 231, in __aexit__
+    await self.gen.athrow(value)
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/nat/plugins/langchain/llm.py", line 236, in openai_langchain
+    await http_async_client.aclose()
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/httpx/_client.py", line 1985, in aclose
+    await self._transport.aclose()
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 406, in aclose
+    await self._pool.aclose()
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/httpcore/_async/connection_pool.py", line 353, in aclose
+    await self._close_connections(closing_connections)
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/httpcore/_async/connection_pool.py", line 343, in _close_connections
+    with AsyncShieldCancellation():
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/httpcore/_synchronization.py", line 203, in __init__
+    self._backend = current_async_library()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/httpcore/_synchronization.py", line 30, in current_async_library
+    environment = sniffio.current_async_library()
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/sniffio/_impl.py", line 93, in current_async_library
+    raise AsyncLibraryNotFoundError(
+sniffio._impl.AsyncLibraryNotFoundError: unknown async library, or not in async context
+
+2026-04-08 01:31:04 - ERROR    - asyncio:1833 - Task was destroyed but it is pending!
+task: <Task pending name='Task-464' coro=<LifespanOn.main() done, defined at /Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/uvicorn/lifespan/on.py:78> wait_for=<Future cancelled>>

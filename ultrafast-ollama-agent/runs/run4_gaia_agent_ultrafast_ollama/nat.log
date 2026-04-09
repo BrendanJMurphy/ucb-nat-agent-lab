@@ -1,0 +1,917 @@
+2026-04-08 01:42:43 - INFO     - nat.cli.commands.start:192 - Starting NAT from config file: 'ultrafast-ollama-agent/gaia_agent_ultrafast_ollama.yml'
+2026-04-08 01:42:44 - INFO     - distributed.http.proxy:86 - To route to workers diagnostics web server please install jupyter-server-proxy: python -m pip install jupyter-server-proxy
+2026-04-08 01:42:44 - INFO     - distributed.scheduler:1765 - State start
+2026-04-08 01:42:44 - INFO     - distributed.diskutils:252 - Found stale lock file and directory '/var/folders/gw/lscf3y9555n4khw4hgdvjly40000gn/T/dask-scratch-space/worker-zd1rx64b', purging
+2026-04-08 01:42:44 - INFO     - distributed.diskutils:252 - Found stale lock file and directory '/var/folders/gw/lscf3y9555n4khw4hgdvjly40000gn/T/dask-scratch-space/worker-03fpxyeg', purging
+2026-04-08 01:42:44 - INFO     - distributed.diskutils:252 - Found stale lock file and directory '/var/folders/gw/lscf3y9555n4khw4hgdvjly40000gn/T/dask-scratch-space/worker-c3iici5s', purging
+2026-04-08 01:42:44 - INFO     - distributed.diskutils:252 - Found stale lock file and directory '/var/folders/gw/lscf3y9555n4khw4hgdvjly40000gn/T/dask-scratch-space/worker-w2hprisl', purging
+2026-04-08 01:42:44 - INFO     - distributed.diskutils:252 - Found stale lock file and directory '/var/folders/gw/lscf3y9555n4khw4hgdvjly40000gn/T/dask-scratch-space/worker-ahp25hg7', purging
+2026-04-08 01:42:44 - INFO     - distributed.diskutils:252 - Found stale lock file and directory '/var/folders/gw/lscf3y9555n4khw4hgdvjly40000gn/T/dask-scratch-space/scheduler-ktrssxxc', purging
+2026-04-08 01:42:44 - INFO     - distributed.diskutils:252 - Found stale lock file and directory '/var/folders/gw/lscf3y9555n4khw4hgdvjly40000gn/T/dask-scratch-space/worker-t58pg4zx', purging
+2026-04-08 01:42:44 - INFO     - distributed.diskutils:252 - Found stale lock file and directory '/var/folders/gw/lscf3y9555n4khw4hgdvjly40000gn/T/dask-scratch-space/worker-qsdqwr_7', purging
+2026-04-08 01:42:44 - INFO     - distributed.diskutils:252 - Found stale lock file and directory '/var/folders/gw/lscf3y9555n4khw4hgdvjly40000gn/T/dask-scratch-space/worker-k_qwwjq6', purging
+2026-04-08 01:42:44 - INFO     - distributed.diskutils:252 - Found stale lock file and directory '/var/folders/gw/lscf3y9555n4khw4hgdvjly40000gn/T/dask-scratch-space/worker-blzkkif5', purging
+2026-04-08 01:42:44 - INFO     - distributed.diskutils:252 - Found stale lock file and directory '/var/folders/gw/lscf3y9555n4khw4hgdvjly40000gn/T/dask-scratch-space/worker-92xdt2td', purging
+2026-04-08 01:42:44 - INFO     - distributed.diskutils:252 - Found stale lock file and directory '/var/folders/gw/lscf3y9555n4khw4hgdvjly40000gn/T/dask-scratch-space/worker-edl4je02', purging
+2026-04-08 01:42:44 - INFO     - distributed.scheduler:4281 -   Scheduler at:     tcp://127.0.0.1:53141
+2026-04-08 01:42:44 - INFO     - distributed.scheduler:4296 -   dashboard at:  http://127.0.0.1:8787/status
+2026-04-08 01:42:44 - INFO     - distributed.scheduler:8176 - Registering Worker plugin shuffle
+2026-04-08 01:42:44 - INFO     - distributed.nanny:368 -         Start Nanny at: 'tcp://127.0.0.1:53144'
+2026-04-08 01:42:44 - INFO     - distributed.nanny:368 -         Start Nanny at: 'tcp://127.0.0.1:53145'
+2026-04-08 01:42:44 - INFO     - distributed.nanny:368 -         Start Nanny at: 'tcp://127.0.0.1:53146'
+2026-04-08 01:42:44 - INFO     - distributed.nanny:368 -         Start Nanny at: 'tcp://127.0.0.1:53147'
+2026-04-08 01:42:44 - INFO     - distributed.nanny:368 -         Start Nanny at: 'tcp://127.0.0.1:53148'
+2026-04-08 01:42:44 - INFO     - distributed.nanny:368 -         Start Nanny at: 'tcp://127.0.0.1:53149'
+2026-04-08 01:42:44 - INFO     - distributed.nanny:368 -         Start Nanny at: 'tcp://127.0.0.1:53150'
+2026-04-08 01:42:44 - INFO     - distributed.nanny:368 -         Start Nanny at: 'tcp://127.0.0.1:53151'
+2026-04-08 01:42:44 - INFO     - distributed.nanny:368 -         Start Nanny at: 'tcp://127.0.0.1:53152'
+2026-04-08 01:42:44 - INFO     - distributed.nanny:368 -         Start Nanny at: 'tcp://127.0.0.1:53153'
+2026-04-08 01:42:44 - INFO     - distributed.nanny:368 -         Start Nanny at: 'tcp://127.0.0.1:53154'
+2026-04-08 01:42:45 - INFO     - distributed.scheduler:4629 - Register worker addr: tcp://127.0.0.1:53168 name: 0
+2026-04-08 01:42:45 - INFO     - distributed.scheduler:6218 - Starting worker compute stream, tcp://127.0.0.1:53168
+2026-04-08 01:42:45 - INFO     - distributed.core:883 - Starting established connection to tcp://127.0.0.1:53170
+2026-04-08 01:42:45 - INFO     - distributed.scheduler:4629 - Register worker addr: tcp://127.0.0.1:53171 name: 5
+2026-04-08 01:42:45 - INFO     - distributed.scheduler:6218 - Starting worker compute stream, tcp://127.0.0.1:53171
+2026-04-08 01:42:45 - INFO     - distributed.core:883 - Starting established connection to tcp://127.0.0.1:53175
+2026-04-08 01:42:45 - INFO     - distributed.scheduler:4629 - Register worker addr: tcp://127.0.0.1:53172 name: 1
+2026-04-08 01:42:45 - INFO     - distributed.scheduler:6218 - Starting worker compute stream, tcp://127.0.0.1:53172
+2026-04-08 01:42:45 - INFO     - distributed.core:883 - Starting established connection to tcp://127.0.0.1:53178
+2026-04-08 01:42:46 - INFO     - distributed.scheduler:4629 - Register worker addr: tcp://127.0.0.1:53173 name: 7
+2026-04-08 01:42:46 - INFO     - distributed.scheduler:6218 - Starting worker compute stream, tcp://127.0.0.1:53173
+2026-04-08 01:42:46 - INFO     - distributed.core:883 - Starting established connection to tcp://127.0.0.1:53180
+2026-04-08 01:42:46 - INFO     - distributed.scheduler:4629 - Register worker addr: tcp://127.0.0.1:53183 name: 10
+2026-04-08 01:42:46 - INFO     - distributed.scheduler:6218 - Starting worker compute stream, tcp://127.0.0.1:53183
+2026-04-08 01:42:46 - INFO     - distributed.core:883 - Starting established connection to tcp://127.0.0.1:53186
+2026-04-08 01:42:46 - INFO     - distributed.scheduler:4629 - Register worker addr: tcp://127.0.0.1:53176 name: 2
+2026-04-08 01:42:46 - INFO     - distributed.scheduler:6218 - Starting worker compute stream, tcp://127.0.0.1:53176
+2026-04-08 01:42:46 - INFO     - distributed.core:883 - Starting established connection to tcp://127.0.0.1:53182
+2026-04-08 01:42:46 - INFO     - distributed.scheduler:4629 - Register worker addr: tcp://127.0.0.1:53187 name: 3
+2026-04-08 01:42:46 - INFO     - distributed.scheduler:6218 - Starting worker compute stream, tcp://127.0.0.1:53187
+2026-04-08 01:42:46 - INFO     - distributed.core:883 - Starting established connection to tcp://127.0.0.1:53191
+2026-04-08 01:42:46 - INFO     - distributed.scheduler:4629 - Register worker addr: tcp://127.0.0.1:53184 name: 9
+2026-04-08 01:42:46 - INFO     - distributed.scheduler:6218 - Starting worker compute stream, tcp://127.0.0.1:53184
+2026-04-08 01:42:46 - INFO     - distributed.core:883 - Starting established connection to tcp://127.0.0.1:53189
+2026-04-08 01:42:46 - INFO     - distributed.scheduler:4629 - Register worker addr: tcp://127.0.0.1:53192 name: 4
+2026-04-08 01:42:46 - INFO     - distributed.scheduler:6218 - Starting worker compute stream, tcp://127.0.0.1:53192
+2026-04-08 01:42:46 - INFO     - distributed.core:883 - Starting established connection to tcp://127.0.0.1:53194
+2026-04-08 01:42:46 - INFO     - distributed.scheduler:4629 - Register worker addr: tcp://127.0.0.1:53195 name: 8
+2026-04-08 01:42:46 - INFO     - distributed.scheduler:6218 - Starting worker compute stream, tcp://127.0.0.1:53195
+2026-04-08 01:42:46 - INFO     - distributed.core:883 - Starting established connection to tcp://127.0.0.1:53197
+2026-04-08 01:42:46 - INFO     - distributed.scheduler:4629 - Register worker addr: tcp://127.0.0.1:53198 name: 6
+2026-04-08 01:42:46 - INFO     - distributed.scheduler:6218 - Starting worker compute stream, tcp://127.0.0.1:53198
+2026-04-08 01:42:46 - INFO     - distributed.core:883 - Starting established connection to tcp://127.0.0.1:53200
+2026-04-08 01:42:46 - INFO     - distributed.scheduler:5953 - Receive client connection: Client-c5326100-330d-11f1-be71-bbcccb8a156f
+2026-04-08 01:42:46 - INFO     - distributed.core:883 - Starting established connection to tcp://127.0.0.1:53201
+2026-04-08 01:42:46 - INFO     - nat.front_ends.fastapi.fastapi_front_end_plugin:134 - Created local Dask cluster with scheduler at tcp://127.0.0.1:53141 using processes workers
+2026-04-08 01:42:46 - WARNING  - nat.front_ends.fastapi.async_jobs.job_store:579 - Database file /Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.tmp/job_store.db already exists, it will be overwritten.
+2026-04-08 01:42:46 - INFO     - nat.front_ends.fastapi.fastapi_front_end_plugin:69 - Submitting periodic cleanup task to Dask cluster at tcp://127.0.0.1:53141
+2026-04-08 01:42:46 - INFO     - nat.front_ends.fastapi.async_jobs.async_job:117 - Starting periodic cleanup of expired jobs every 300 seconds
+2026-04-08 01:42:46 - WARNING:  Current configuration will not reload as not all conditions are met, please refer to documentation.
+2026-04-08 01:42:46 - INFO:     Started server process [97905]
+2026-04-08 01:42:46 - INFO:     Waiting for application startup.
+2026-04-08 01:42:46 - INFO     - phoenix.config:2788 - 📋 Ensuring phoenix working directory: /Users/brendan.a.murphy/.phoenix
+2026-04-08 01:42:46 - INFO     - alembic.runtime.plugins:37 - setup plugin alembic.autogenerate.schemas
+2026-04-08 01:42:46 - INFO     - alembic.runtime.plugins:37 - setup plugin alembic.autogenerate.tables
+2026-04-08 01:42:46 - INFO     - alembic.runtime.plugins:37 - setup plugin alembic.autogenerate.types
+2026-04-08 01:42:46 - INFO     - alembic.runtime.plugins:37 - setup plugin alembic.autogenerate.constraints
+2026-04-08 01:42:46 - INFO     - alembic.runtime.plugins:37 - setup plugin alembic.autogenerate.defaults
+2026-04-08 01:42:46 - INFO     - alembic.runtime.plugins:37 - setup plugin alembic.autogenerate.comments
+2026-04-08 01:42:51 - INFO     - nat.front_ends.fastapi.fastapi_front_end_plugin_worker:238 - Evaluation package not installed, skipping evaluator initialization
+2026-04-08 01:42:51 - INFO     - nat.runtime.session:327 - Shared workflow built (entry_function=None)
+2026-04-08 01:42:51 - INFO     - nat.front_ends.fastapi.routes.execution:157 - Added HTTP interactive execution endpoints at /executions/...
+2026-04-08 01:42:51 - INFO     - nat.front_ends.fastapi.routes.health:55 - Added health check endpoint at /health
+2026-04-08 01:42:51 - INFO     - nat.front_ends.fastapi.routes.generate:136 - Expecting generate request payloads in the following format: {'messages': FieldInfo(annotation=Union[list[Message], NoneType], required=False, default=None, description='A non-empty conversation of messages to process.', metadata=[typing.Annotated[list[nat.data_models.api_server.Message], Len(min_length=1, max_length=None)]]), 'input_message': FieldInfo(annotation=Union[str, NoneType], required=False, default=None, description='A single input message to process. Useful for functions that do not require a conversation')}
+2026-04-08 01:42:51 - INFO     - nat.front_ends.fastapi.routes.generate:136 - Expecting generate request payloads in the following format: {'messages': FieldInfo(annotation=Union[list[Message], NoneType], required=False, default=None, description='A non-empty conversation of messages to process.', metadata=[typing.Annotated[list[nat.data_models.api_server.Message], Len(min_length=1, max_length=None)]]), 'input_message': FieldInfo(annotation=Union[str, NoneType], required=False, default=None, description='A single input message to process. Useful for functions that do not require a conversation')}
+2026-04-08 01:42:51 - INFO     - nat.front_ends.fastapi.routes.generate:136 - Expecting generate request payloads in the following format: {'messages': FieldInfo(annotation=Union[list[Message], NoneType], required=False, default=None, description='A non-empty conversation of messages to process.', metadata=[typing.Annotated[list[nat.data_models.api_server.Message], Len(min_length=1, max_length=None)]]), 'input_message': FieldInfo(annotation=Union[str, NoneType], required=False, default=None, description='A single input message to process. Useful for functions that do not require a conversation')}
+2026-04-08 01:42:51 - INFO     - nat.front_ends.fastapi.routes.generate:136 - Expecting generate request payloads in the following format: {'messages': FieldInfo(annotation=Union[list[Message], NoneType], required=False, default=None, description='A non-empty conversation of messages to process.', metadata=[typing.Annotated[list[nat.data_models.api_server.Message], Len(min_length=1, max_length=None)]]), 'input_message': FieldInfo(annotation=Union[str, NoneType], required=False, default=None, description='A single input message to process. Useful for functions that do not require a conversation')}
+2026-04-08 01:42:51 - INFO     - nat.front_ends.fastapi.routes.generate:136 - Expecting generate request payloads in the following format: {'messages': FieldInfo(annotation=Union[list[Message], NoneType], required=False, default=None, description='A non-empty conversation of messages to process.', metadata=[typing.Annotated[list[nat.data_models.api_server.Message], Len(min_length=1, max_length=None)]]), 'input_message': FieldInfo(annotation=Union[str, NoneType], required=False, default=None, description='A single input message to process. Useful for functions that do not require a conversation')}
+2026-04-08 01:42:51 - INFO     - nat.front_ends.fastapi.routes.generate:136 - Expecting generate request payloads in the following format: {'messages': FieldInfo(annotation=Union[list[Message], NoneType], required=False, default=None, description='A non-empty conversation of messages to process.', metadata=[typing.Annotated[list[nat.data_models.api_server.Message], Len(min_length=1, max_length=None)]]), 'input_message': FieldInfo(annotation=Union[str, NoneType], required=False, default=None, description='A single input message to process. Useful for functions that do not require a conversation')}
+2026-04-08 01:42:51 - WARNING  - nat.front_ends.fastapi.fastapi_front_end_plugin_worker:344 - nvidia-nat-eval is not installed; skipping evaluate routes.
+2026-04-08 01:42:51 - WARNING  - nat.front_ends.fastapi.fastapi_front_end_plugin_worker:350 - nvidia-nat-mcp is not installed; skipping MCP client tool list routes.
+2026-04-08 01:42:51 - INFO:     Application startup complete.
+2026-04-08 01:42:51 - INFO:     Uvicorn running on http://localhost:8000 (Press CTRL+C to quit)
+2026-04-08 01:42:53 - INFO:     ::1:53225 - "GET /health HTTP/1.1" 200 OK
+2026-04-08 01:42:53 - INFO:     ::1:53226 - "GET /health HTTP/1.1" 200 OK
+2026-04-08 01:42:54 - INFO     - nat.observability.exporter_manager:269 - Started exporter 'phoenix'
+2026-04-08 01:43:34 - INFO     - httpx:1740 - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 01:43:53 - INFO     - nat.plugins.langchain.agent.tool_calling_agent.agent:110 - 
+------------------------------
+[AGENT]
+[33mAgent input: How many studio albums were published by Mercedes Sosa between 2000 and 2009 (included)? You can use the latest 2022 version of english wikipedia.
+[36mAgent's thoughts: 
+content='' additional_kwargs={} response_metadata={'model_provider': 'openai', 'finish_reason': 'tool_calls', 'model_name': 'qwen3.5:27b', 'system_fingerprint': 'fp_ollama'} id='lc_run--019d6b9d-764c-70a3-a1b8-4ce2fb3db1ba' tool_calls=[{'name': 'wiki_search', 'args': {'question': 'Mercedes Sosa studio albums discography'}, 'id': 'call_u8wa50u8', 'type': 'tool_call'}] invalid_tool_calls=[] usage_metadata={'input_tokens': 2597, 'output_tokens': 106, 'total_tokens': 2703, 'input_token_details': {}, 'output_token_details': {}} tool_call_chunks=[{'name': 'wiki_search', 'args': '{"question":"Mercedes Sosa studio albums discography"}', 'id': 'call_u8wa50u8', 'index': 0, 'type': 'tool_call_chunk'}] chunk_position='last'[39m
+------------------------------
+2026-04-08 01:43:56 - INFO     - nat.plugins.langchain.agent.base:221 - 
+------------------------------
+[AGENT]
+[37mCalling tools: ['wiki_search']
+[33mTool's input: content='' additional_kwargs={} response_metadata={'model_provider': 'openai', 'finish_reason': 'tool_calls', 'model_name': 'qwen3.5:27b', 'system_fingerprint': 'fp_ollama'} id='lc_run--019d6b9d-764c-70a3-a1b8-4ce2fb3db1ba' tool_calls=[{'name': 'wiki_search', 'args': {'question': 'Mercedes Sosa studio albums discography'}, 'id': 'call_u8wa50u8', 'type': 'tool_call'}] invalid_tool_calls=[] usage_metadata={'input_tokens': 2597, 'output_tokens': 106, 'total_tokens': 2703, 'input_token_details': {}, 'output_token_details': {}} tool_call_chunks=[{'name': 'wiki_search', 'args': '{"question":"Mercedes Sosa studio albums discography"}', 'id': 'call_u8wa50u8', 'index': 0, 'type': 'tool_call_chunk'}] chunk_position='last'
+[36mTool's response: 
+<Document source="https://en.wikipedia.org/wiki/Mercedes_Sosa" page=""/>
+Haydée Marta Mercedes Sosa Girón (9 July 1935 – 4 October 2009) was an Argentine singer who was popular throughout Latin America and many countries outside the region. With her roots in Argentine folk music, Sosa became one of the preeminent exponents of El nuevo cancionero. She gave voice to songs written by many Latin American songwriters. She was hailed as the "voice of the voiceless ones",  and often called "the conscience of Latin America".
+Sosa performed in venues such as the Lincoln Center in New York City, the Théâtre Mogador in Paris, the Sistine Chapel in Vatican City, as well as sold-out shows in New York's Carnegie Hall and the Roman Colosseum during her final decade of life. Her career spanned four decades and she was the recipient of six Latin Grammy awards (2000, 2003, 2004, 2006, 2009, 2011), including a Latin Grammy Lifetime Achievement Award in 2004 and two posthumous Latin Grammy Award for Best ...(rest of response truncated)[39m
+------------------------------
+2026-04-08 01:44:45 - INFO     - httpx:1740 - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 01:44:45 - INFO     - nat.plugins.langchain.agent.tool_calling_agent.agent:110 - 
+------------------------------
+[AGENT]
+[33mAgent input: How many studio albums were published by Mercedes Sosa between 2000 and 2009 (included)? You can use the latest 2022 version of english wikipedia.
+
+<Document source="https://en.wikipedia.org/wiki/Mercedes_Sosa" page=""/>
+Haydée Marta Mercedes Sosa Girón (9 July 1935 – 4 October 2009) was an Argentine singer who was popular throughout Latin America and many countries outside the region. With her roots in Argentine folk music, Sosa became one of the preeminent exponents of El nuevo cancionero. She gave voice to songs written by many Latin American songwriters. She was hailed as the "voice of the voiceless ones",  and often called "the conscience of Latin America".
+Sosa performed in venues such as the Lincoln Center in New York City, the Théâtre Mogador in Paris, the Sistine Chapel in Vatican City, as well as sold-out shows in New York's Carnegie Hall and the Roman Colosseum during her final decade of life. Her career spanned four decades and she was the recipient of six Latin Grammy awards (2000, 2003, 2004, 2006, 2009, 2011), including a Latin Grammy Lifetime Achievement Award in 2004 and two posthumous Latin Grammy Award for Best Folk Album in 2009 and 2011. She won the Premio Gardel in 2000, the main musical award in Argentina. She served as an ambassador for UNICEF.
+
+
+== Life ==
+Sosa was born on 9 July 1935, in San Miguel de Tucumán, in the northwestern Argentine province of Tucumán, of mestizo ancestry. She was of French, Spanish and Diaguita descent. Her nickname "la negra", which is a common nickname in Argentina for people with darker complexion, is a reference to her indigenous heritage. Her parents, a day laborer and a washerwoman, were Peronists, although they never registered in the party, and she started her career as a singer for the Peronist Party in Tucuman under the name Gladys Osorio. In 1950, at age fifteen, she won a singing competition organized by a local radio station and was given a contract to perform for two months. She recorded her first album, La Voz de la Zafra, in 1959. A performance at the 1965 Cosquín National Folklore Festival—where she was introduced and brought to the stage while sitting in the audience by fellow folk singer Jorge Cafrune— brought her to the attention of the Argentine public. Sosa and her first husband, Manuel Oscar Matus, with whom she had one son, were key players in the mid-60s nueva canción movement (which was called nuevo cancionero in Argentina). Her second record was Canciones con Fundamento, a collection of Argentine folk songs.
+
+Sosa "spent the late 1960s building her audience in Europe and among the cosmopolitan middle class in Buenos Aires, becoming in the process a much bigger star" than her contemporaries. In 1967, Sosa toured the United States and Europe with great success. In later years, she performed and recorded extensively, broadening her repertoire to include material from throughout Latin America.
+In the early 1970s, Sosa released two concept albums in collaboration with composer Ariel Ramírez and lyricist Félix Luna: Cantata Sudamericana and Mujeres Argentinas (Argentine Women). She also recorded a tribute to Chilean musician Violeta Parra in 1971, including what was to become one of Sosa's signature songs, Gracias a la vida. She further popularized of songs written by Milton Nascimento of Brazil and Pablo Milanés and Silvio Rodríguez both from Cuba. Throughout the decade, she released albums such as Hasta la Victoria in 1972 and Traigo un Pueblo en mi Voz in 1973. They featured songs like "Cuando tenga la tierra", written by Ariel Petrocelli and Daniel Toro, which tackles political and social issues like wealth and land inequality. During the 1970s she was a part of two films by the director Leopoldo Torre Nilsson: El Santo de la Espada in 1970 and Güemes, la tierra en armas in 1971, in which she portrayed Juana Azurduy de Padilla, the guerrilla military leader who fought for Argentine independence.
+
+After the military junta of Jorge Videla came to power in 1976, the atmosphere in Argentina grew increasingly oppressive. Sosa faced death threats against both her and her family, but refused for many years to leave the country. At a concert in La Plata in 1979, Sosa was sear
+</Document>
+
+---
+
+<Document source="https://en.wikipedia.org/wiki/Cantora,_un_Viaje_%C3%8Dntimo" page=""/>
+Cantora, un Viaje Íntimo  (English: Cantora, An Intimate Journey) is a double album by Argentine singer Mercedes Sosa, released on 2009 through Sony Music Argentina. The album features Cantora 1 and Cantora 2, the project is Sosa's final album before her death on October 4, 2009.
+At the 10th Annual Latin Grammy Awards, Cantora 1 was nominated for Album of the Year and won Best Folk Album and Best Recording Package, the latter award went to Alejandro Ros, the art director of the album. Additionally, Sosa won two out of five nominations for the albums at the Gardel Awards 2010, the double album was nominated for Album of the Year and Production of the Year and won Best DVD while both Cantora 1 and Cantora 2 were nominated for Best Female Folk Album, with the former winning the category.
+The double album was a commercial success, being certified platinum by the CAPIF selling more than 200,000 copies in Argentina, Cantora 1 was also certified platinum selling 40,000 copies while Cantora 2 was certified gold selling 20,000 copies. The album also peaked at numbers 22 and 8 at the Top Latin Albums and Latin Pop Albums charts in United States, respectively, being Sosa's only appearances on both charts.
+At documentary film titled Mercedes Sosa, Cantora un viaje íntimo was released on 2009, it was directed by Rodrigo Vila and features the recording process of the album as well as testimonies from the different guest artists that appeared on the project.
+
+
+== Background ==
+The albums were produced by Popi Spatocco, frequent collaborator of Sosa, engineered by Jorge "Portugués" Da Silva and recorded from May 2008 to June 2009 at Estudios Panda and Estudios Ion, both in Buenos Aires, Argentina, the first session took place at Estudios Panda while the rest of the album was recorded at Estudios Ion, the first songs to be recorded were "Agua, Fuego, Tierra y Viento" with Argentine singer Soledad Pastorutti and "Misionera" with Brazilian accordionist Luiz Carlos Borges, the recording of the album was marked by interruptions due to the delicate health condition of Sosa, she would eventually die on October 16, 2009 at age 74, a couple of months following the release of the albums, about Cantora, Spatocco said that "it was like receiving a diploma of honor, she was dedicated to whatever happened because she knew that I had her back".
+
+
+== Content ==
+The album contains a series of duet versions of songs alongside different artists from both Argentina, as well as from other countries such as Mexico, Uruguay, Brazil, Colombia, Spain and Venezuela. The variety of songs included range from songs performed with their original artist to songs performed with artists different than their original performer, many of the artists featured make reprises of their own songs for the album like Gustavo Cerati in the version of Soda Stereo's "Zonas de Promesas", Charly García in the version of Serú Girán's "Desarma y Sangra" and Luis Alberto Spinetta in the version of his song "Barro Tal Vez", while others appear in versions of songs not from their discography, like Shakira, who features in the track "La Maza", originally written and performed by Silvio Rodríguez, and Vicentico who appears the version of Ruben Blades's "Parao". The albums end with a version of the Argentine National Anthem, being the only song in the albums to not feature a particular singer.
+
+
+== Critical reception ==
+
+Mariano Prunes from AllMusic gave both volumes of the album three and a half stars out of five. In his review for Cantora 1 he wrote that "contrary to the quintessential Sosa recordings, Cantora is a fairly subdued affair, with most songs whispered against unobtrusive yet tasteful acoustic arrangements by Poppi Spatocco", also commenting that the production "certainly works very well, as it creates an encompassing sonic texture that helps to render the entire album less dissimilar than it may have been". In the review for Cantora 2 he wrote that both albums as a whole are "a touchi
+</Document>
+
+---
+
+<Document source="https://en.wikipedia.org/wiki/Joan_Baez_discography" page=""/>
+This is a discography for American folk singer and songwriter Joan Baez.
+
+
+== Studio albums ==
+
+
+=== 1959 ===
+"Folksingers 'Round Harvard Square" 1959 - with Bill Wood and Ted Alevizos
+
+
+=== 1960s ===
+
+
+=== 1970s ===
+
+
+=== 1980–present ===
+
+
+== Live albums ==
+
+
+== Soundtrack albums ==
+Sacco & Vanzetti, RCA Victor (1971)
+Carry It On, Vanguard (1971)
+Silent Running, Decca (1972)
+How Sweet the Sound, Razor & Tie (2009)
+
+
+== Compilations ==
+Folksingers 'Round Harvard Square (1959) / Re-Released as The Best of Joan Baez, Squire (1963)#45 POP
+Portrait of Joan Baez (1967) (UK Only)
+Joan Baez On Vanguard (1969) (UK Only) #15 UK
+The First 10 Years, Vanguard (November 1970) #73 US #41 UK #37 CAN
+The Joan Baez Ballad Book, Vanguard (1972) #188 US
+Hits: Greatest and Others, Vanguard (1973) #163 US, #63 Australia
+The Contemporary Ballad Book, Vanguard (1974)
+The Joan Baez Lovesong Album, Vanguard (1976) #205 US
+Best of Joan C. Baez, A&M (1977) #121 US
+The Joan Baez Country Music Album (1979)
+Very Early Joan, Vanguard (1982)
+Joan Baez: Classics, A&M (1986)
+Brothers in Arms, Gold Castle (1991)
+No Woman No Cry, Laserlight (February 1992)
+Rare, Live & Classic (box set), Vanguard (1993)
+The Best of Joan Baez, Vanguard (1995)
+Greatest Hits, A&M (1996)
+Vanguard Sessions: Baez Sings Dylan, Vanguard (1998)
+Imagine, Universal 1998
+Best of Joan Baez: The Millennium Collection, A&M/Universal (1999)
+The Complete A&M Recordings, Universal/A&M (2003)
+Vanguard Visionaries: Joan Baez, Vanguard (2007)
+The Complete Gold Castle Masters (box set), Razor & Tie (2017)
+
+
+== Singles ==
+
+
+== EPs ==
+Silver Dagger & Other Songs, Fontana (1961) UK
+With God on Our Side, Fontana (1963) UK
+Don't Think Twice, It's All Right, Fontana (1963) UK
+Luv Is the Foundation w/ Rocker-T (2009) US
+
+
+== Video albums ==
+In Concert, Pioneer (VHS, Laserdisc 1990)
+Live at Sing Sing, NY 1972 (w/ B.B. King),  (DVD 2004)
+Three Voices: Live in Concert (1988 concert w/ Konstantin Wecker & Mercedes Sosa), (DVD 2004)
+How Sweet the Sound, American Masters/Razor & Tie (DVD 2009)
+Golden Hits: Live Collection, Blueline (DVD 2013)
+Oh Freedom: Live in London, Hudson Street (DVD 2014)
+75th Birthday Celebration, Razor & Tie (DVD 2016)
+
+
+== Contributions ==
+Hard Rain by Bob Dylan (1976) - guitar, background vocals
+4 Songs From Renaldo and Clara EP by Bob Dylan (1978) - vocals on "Never Let Me Go"
+The Butterfly Tree by Julia Butterfly Hill, Joan Baez, Joy Carlin, Berkeley Symphony Orchestra & Kent Nagano (2002) - vocals
+The Bootleg Series Vol. 5: Bob Dylan Live 1975, The Rolling Thunder Revue (2002) - vocals, acoustic guitar & percussion on 4 songs
+The Bootleg Series Vol. 6: Bob Dylan Live 1964, Concert at Philharmonic Hall (2004) - vocals on 4 songs
+Corazón libre by Mercedes Sosa (2005) - cover art
+Born to the Breed: A Tribute to Judy Collins (2008) - "Since You've Asked"
+Journey to the New World by Sharon Isbin, Joan Baez & Mark O'Connor (2009) - "Joan Baez Suite Op. 144" & "Go 'Way from My Window"
+Tune In, Turn Up, Sing Out by San Francisco Gay Men's Chorus (2009) - "Swingin with the Saints" & "Imagine"
+Bob Dylan – The Rolling Thunder Revue: The 1975 Live Recordings (2019) - vocals, acoustic guitar & percussion on 12 songs
+Als teus ulls by Mario Muñoz feat. Lluís Llach, Gemma Humet & Joan Baez (2019) - single 
+No Kings by Jesse Welles (2025) - vocals 
+
+
+== References ==
+
+
+== External links ==
+Joan Baez discography at Discogs
+</Document>
+[36mAgent's thoughts: 
+content='' additional_kwargs={} response_metadata={'model_provider': 'openai', 'finish_reason': 'tool_calls', 'model_name': 'qwen3.5:27b', 'system_fingerprint': 'fp_ollama'} id='lc_run--019d6b9e-65f9-7072-92e7-4446a8345ef3' tool_calls=[{'name': 'fetch_url', 'args': {'url': 'https://en.wikipedia.org/wiki/Mercedes_Sosa_discography'}, 'id': 'call_gzzhst07', 'type': 'tool_call'}] invalid_tool_calls=[] usage_metadata={'input_tokens': 5852, 'output_tokens': 40, 'total_tokens': 5892, 'input_token_details': {}, 'output_token_details': {}} tool_call_chunks=[{'name': 'fetch_url', 'args': '{"url":"https://en.wikipedia.org/wiki/Mercedes_Sosa_discography"}', 'id': 'call_gzzhst07', 'index': 0, 'type': 'tool_call_chunk'}] chunk_position='last'[39m
+------------------------------
+2026-04-08 01:44:45 - INFO     - nat.plugins.langchain.agent.base:221 - 
+------------------------------
+[AGENT]
+[37mCalling tools: ['fetch_url']
+[33mTool's input: content='' additional_kwargs={} response_metadata={'model_provider': 'openai', 'finish_reason': 'tool_calls', 'model_name': 'qwen3.5:27b', 'system_fingerprint': 'fp_ollama'} id='lc_run--019d6b9e-65f9-7072-92e7-4446a8345ef3' tool_calls=[{'name': 'fetch_url', 'args': {'url': 'https://en.wikipedia.org/wiki/Mercedes_Sosa_discography'}, 'id': 'call_gzzhst07', 'type': 'tool_call'}] invalid_tool_calls=[] usage_metadata={'input_tokens': 5852, 'output_tokens': 40, 'total_tokens': 5892, 'input_token_details': {}, 'output_token_details': {}} tool_call_chunks=[{'name': 'fetch_url', 'args': '{"url":"https://en.wikipedia.org/wiki/Mercedes_Sosa_discography"}', 'id': 'call_gzzhst07', 'index': 0, 'type': 'tool_call_chunk'}] chunk_position='last'
+[36mTool's response: 
+Error fetching https://en.wikipedia.org/wiki/Mercedes_Sosa_discography: HTTPError: 404 Client Error: Not Found for url: https://en.wikipedia.org/wiki/Mercedes_Sosa_discography[39m
+------------------------------
+2026-04-08 01:45:09 - INFO     - httpx:1740 - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 01:45:10 - INFO     - nat.plugins.langchain.agent.tool_calling_agent.agent:110 - 
+------------------------------
+[AGENT]
+[33mAgent input: How many studio albums were published by Mercedes Sosa between 2000 and 2009 (included)? You can use the latest 2022 version of english wikipedia.
+
+<Document source="https://en.wikipedia.org/wiki/Mercedes_Sosa" page=""/>
+Haydée Marta Mercedes Sosa Girón (9 July 1935 – 4 October 2009) was an Argentine singer who was popular throughout Latin America and many countries outside the region. With her roots in Argentine folk music, Sosa became one of the preeminent exponents of El nuevo cancionero. She gave voice to songs written by many Latin American songwriters. She was hailed as the "voice of the voiceless ones",  and often called "the conscience of Latin America".
+Sosa performed in venues such as the Lincoln Center in New York City, the Théâtre Mogador in Paris, the Sistine Chapel in Vatican City, as well as sold-out shows in New York's Carnegie Hall and the Roman Colosseum during her final decade of life. Her career spanned four decades and she was the recipient of six Latin Grammy awards (2000, 2003, 2004, 2006, 2009, 2011), including a Latin Grammy Lifetime Achievement Award in 2004 and two posthumous Latin Grammy Award for Best Folk Album in 2009 and 2011. She won the Premio Gardel in 2000, the main musical award in Argentina. She served as an ambassador for UNICEF.
+
+
+== Life ==
+Sosa was born on 9 July 1935, in San Miguel de Tucumán, in the northwestern Argentine province of Tucumán, of mestizo ancestry. She was of French, Spanish and Diaguita descent. Her nickname "la negra", which is a common nickname in Argentina for people with darker complexion, is a reference to her indigenous heritage. Her parents, a day laborer and a washerwoman, were Peronists, although they never registered in the party, and she started her career as a singer for the Peronist Party in Tucuman under the name Gladys Osorio. In 1950, at age fifteen, she won a singing competition organized by a local radio station and was given a contract to perform for two months. She recorded her first album, La Voz de la Zafra, in 1959. A performance at the 1965 Cosquín National Folklore Festival—where she was introduced and brought to the stage while sitting in the audience by fellow folk singer Jorge Cafrune— brought her to the attention of the Argentine public. Sosa and her first husband, Manuel Oscar Matus, with whom she had one son, were key players in the mid-60s nueva canción movement (which was called nuevo cancionero in Argentina). Her second record was Canciones con Fundamento, a collection of Argentine folk songs.
+
+Sosa "spent the late 1960s building her audience in Europe and among the cosmopolitan middle class in Buenos Aires, becoming in the process a much bigger star" than her contemporaries. In 1967, Sosa toured the United States and Europe with great success. In later years, she performed and recorded extensively, broadening her repertoire to include material from throughout Latin America.
+In the early 1970s, Sosa released two concept albums in collaboration with composer Ariel Ramírez and lyricist Félix Luna: Cantata Sudamericana and Mujeres Argentinas (Argentine Women). She also recorded a tribute to Chilean musician Violeta Parra in 1971, including what was to become one of Sosa's signature songs, Gracias a la vida. She further popularized of songs written by Milton Nascimento of Brazil and Pablo Milanés and Silvio Rodríguez both from Cuba. Throughout the decade, she released albums such as Hasta la Victoria in 1972 and Traigo un Pueblo en mi Voz in 1973. They featured songs like "Cuando tenga la tierra", written by Ariel Petrocelli and Daniel Toro, which tackles political and social issues like wealth and land inequality. During the 1970s she was a part of two films by the director Leopoldo Torre Nilsson: El Santo de la Espada in 1970 and Güemes, la tierra en armas in 1971, in which she portrayed Juana Azurduy de Padilla, the guerrilla military leader who fought for Argentine independence.
+
+After the military junta of Jorge Videla came to power in 1976, the atmosphere in Argentina grew increasingly oppressive. Sosa faced death threats against both her and her family, but refused for many years to leave the country. At a concert in La Plata in 1979, Sosa was sear
+</Document>
+
+---
+
+<Document source="https://en.wikipedia.org/wiki/Cantora,_un_Viaje_%C3%8Dntimo" page=""/>
+Cantora, un Viaje Íntimo  (English: Cantora, An Intimate Journey) is a double album by Argentine singer Mercedes Sosa, released on 2009 through Sony Music Argentina. The album features Cantora 1 and Cantora 2, the project is Sosa's final album before her death on October 4, 2009.
+At the 10th Annual Latin Grammy Awards, Cantora 1 was nominated for Album of the Year and won Best Folk Album and Best Recording Package, the latter award went to Alejandro Ros, the art director of the album. Additionally, Sosa won two out of five nominations for the albums at the Gardel Awards 2010, the double album was nominated for Album of the Year and Production of the Year and won Best DVD while both Cantora 1 and Cantora 2 were nominated for Best Female Folk Album, with the former winning the category.
+The double album was a commercial success, being certified platinum by the CAPIF selling more than 200,000 copies in Argentina, Cantora 1 was also certified platinum selling 40,000 copies while Cantora 2 was certified gold selling 20,000 copies. The album also peaked at numbers 22 and 8 at the Top Latin Albums and Latin Pop Albums charts in United States, respectively, being Sosa's only appearances on both charts.
+At documentary film titled Mercedes Sosa, Cantora un viaje íntimo was released on 2009, it was directed by Rodrigo Vila and features the recording process of the album as well as testimonies from the different guest artists that appeared on the project.
+
+
+== Background ==
+The albums were produced by Popi Spatocco, frequent collaborator of Sosa, engineered by Jorge "Portugués" Da Silva and recorded from May 2008 to June 2009 at Estudios Panda and Estudios Ion, both in Buenos Aires, Argentina, the first session took place at Estudios Panda while the rest of the album was recorded at Estudios Ion, the first songs to be recorded were "Agua, Fuego, Tierra y Viento" with Argentine singer Soledad Pastorutti and "Misionera" with Brazilian accordionist Luiz Carlos Borges, the recording of the album was marked by interruptions due to the delicate health condition of Sosa, she would eventually die on October 16, 2009 at age 74, a couple of months following the release of the albums, about Cantora, Spatocco said that "it was like receiving a diploma of honor, she was dedicated to whatever happened because she knew that I had her back".
+
+
+== Content ==
+The album contains a series of duet versions of songs alongside different artists from both Argentina, as well as from other countries such as Mexico, Uruguay, Brazil, Colombia, Spain and Venezuela. The variety of songs included range from songs performed with their original artist to songs performed with artists different than their original performer, many of the artists featured make reprises of their own songs for the album like Gustavo Cerati in the version of Soda Stereo's "Zonas de Promesas", Charly García in the version of Serú Girán's "Desarma y Sangra" and Luis Alberto Spinetta in the version of his song "Barro Tal Vez", while others appear in versions of songs not from their discography, like Shakira, who features in the track "La Maza", originally written and performed by Silvio Rodríguez, and Vicentico who appears the version of Ruben Blades's "Parao". The albums end with a version of the Argentine National Anthem, being the only song in the albums to not feature a particular singer.
+
+
+== Critical reception ==
+
+Mariano Prunes from AllMusic gave both volumes of the album three and a half stars out of five. In his review for Cantora 1 he wrote that "contrary to the quintessential Sosa recordings, Cantora is a fairly subdued affair, with most songs whispered against unobtrusive yet tasteful acoustic arrangements by Poppi Spatocco", also commenting that the production "certainly works very well, as it creates an encompassing sonic texture that helps to render the entire album less dissimilar than it may have been". In the review for Cantora 2 he wrote that both albums as a whole are "a touchi
+</Document>
+
+---
+
+<Document source="https://en.wikipedia.org/wiki/Joan_Baez_discography" page=""/>
+This is a discography for American folk singer and songwriter Joan Baez.
+
+
+== Studio albums ==
+
+
+=== 1959 ===
+"Folksingers 'Round Harvard Square" 1959 - with Bill Wood and Ted Alevizos
+
+
+=== 1960s ===
+
+
+=== 1970s ===
+
+
+=== 1980–present ===
+
+
+== Live albums ==
+
+
+== Soundtrack albums ==
+Sacco & Vanzetti, RCA Victor (1971)
+Carry It On, Vanguard (1971)
+Silent Running, Decca (1972)
+How Sweet the Sound, Razor & Tie (2009)
+
+
+== Compilations ==
+Folksingers 'Round Harvard Square (1959) / Re-Released as The Best of Joan Baez, Squire (1963)#45 POP
+Portrait of Joan Baez (1967) (UK Only)
+Joan Baez On Vanguard (1969) (UK Only) #15 UK
+The First 10 Years, Vanguard (November 1970) #73 US #41 UK #37 CAN
+The Joan Baez Ballad Book, Vanguard (1972) #188 US
+Hits: Greatest and Others, Vanguard (1973) #163 US, #63 Australia
+The Contemporary Ballad Book, Vanguard (1974)
+The Joan Baez Lovesong Album, Vanguard (1976) #205 US
+Best of Joan C. Baez, A&M (1977) #121 US
+The Joan Baez Country Music Album (1979)
+Very Early Joan, Vanguard (1982)
+Joan Baez: Classics, A&M (1986)
+Brothers in Arms, Gold Castle (1991)
+No Woman No Cry, Laserlight (February 1992)
+Rare, Live & Classic (box set), Vanguard (1993)
+The Best of Joan Baez, Vanguard (1995)
+Greatest Hits, A&M (1996)
+Vanguard Sessions: Baez Sings Dylan, Vanguard (1998)
+Imagine, Universal 1998
+Best of Joan Baez: The Millennium Collection, A&M/Universal (1999)
+The Complete A&M Recordings, Universal/A&M (2003)
+Vanguard Visionaries: Joan Baez, Vanguard (2007)
+The Complete Gold Castle Masters (box set), Razor & Tie (2017)
+
+
+== Singles ==
+
+
+== EPs ==
+Silver Dagger & Other Songs, Fontana (1961) UK
+With God on Our Side, Fontana (1963) UK
+Don't Think Twice, It's All Right, Fontana (1963) UK
+Luv Is the Foundation w/ Rocker-T (2009) US
+
+
+== Video albums ==
+In Concert, Pioneer (VHS, Laserdisc 1990)
+Live at Sing Sing, NY 1972 (w/ B.B. King),  (DVD 2004)
+Three Voices: Live in Concert (1988 concert w/ Konstantin Wecker & Mercedes Sosa), (DVD 2004)
+How Sweet the Sound, American Masters/Razor & Tie (DVD 2009)
+Golden Hits: Live Collection, Blueline (DVD 2013)
+Oh Freedom: Live in London, Hudson Street (DVD 2014)
+75th Birthday Celebration, Razor & Tie (DVD 2016)
+
+
+== Contributions ==
+Hard Rain by Bob Dylan (1976) - guitar, background vocals
+4 Songs From Renaldo and Clara EP by Bob Dylan (1978) - vocals on "Never Let Me Go"
+The Butterfly Tree by Julia Butterfly Hill, Joan Baez, Joy Carlin, Berkeley Symphony Orchestra & Kent Nagano (2002) - vocals
+The Bootleg Series Vol. 5: Bob Dylan Live 1975, The Rolling Thunder Revue (2002) - vocals, acoustic guitar & percussion on 4 songs
+The Bootleg Series Vol. 6: Bob Dylan Live 1964, Concert at Philharmonic Hall (2004) - vocals on 4 songs
+Corazón libre by Mercedes Sosa (2005) - cover art
+Born to the Breed: A Tribute to Judy Collins (2008) - "Since You've Asked"
+Journey to the New World by Sharon Isbin, Joan Baez & Mark O'Connor (2009) - "Joan Baez Suite Op. 144" & "Go 'Way from My Window"
+Tune In, Turn Up, Sing Out by San Francisco Gay Men's Chorus (2009) - "Swingin with the Saints" & "Imagine"
+Bob Dylan – The Rolling Thunder Revue: The 1975 Live Recordings (2019) - vocals, acoustic guitar & percussion on 12 songs
+Als teus ulls by Mario Muñoz feat. Lluís Llach, Gemma Humet & Joan Baez (2019) - single 
+No Kings by Jesse Welles (2025) - vocals 
+
+
+== References ==
+
+
+== External links ==
+Joan Baez discography at Discogs
+</Document>
+
+Error fetching https://en.wikipedia.org/wiki/Mercedes_Sosa_discography: HTTPError: 404 Client Error: Not Found for url: https://en.wikipedia.org/wiki/Mercedes_Sosa_discography
+[36mAgent's thoughts: 
+content='' additional_kwargs={} response_metadata={'model_provider': 'openai', 'finish_reason': 'tool_calls', 'model_name': 'qwen3.5:27b', 'system_fingerprint': 'fp_ollama'} id='lc_run--019d6b9f-280b-71b0-8761-c70d230d3303' tool_calls=[{'name': 'fetch_url', 'args': {'url': 'https://en.wikipedia.org/wiki/Mercedes_Sosa'}, 'id': 'call_m6wn6hei', 'type': 'tool_call'}] invalid_tool_calls=[] usage_metadata={'input_tokens': 5951, 'output_tokens': 38, 'total_tokens': 5989, 'input_token_details': {}, 'output_token_details': {}} tool_call_chunks=[{'name': 'fetch_url', 'args': '{"url":"https://en.wikipedia.org/wiki/Mercedes_Sosa"}', 'id': 'call_m6wn6hei', 'index': 0, 'type': 'tool_call_chunk'}] chunk_position='last'[39m
+------------------------------
+2026-04-08 01:45:10 - INFO     - nat.plugins.langchain.agent.base:221 - 
+------------------------------
+[AGENT]
+[37mCalling tools: ['fetch_url']
+[33mTool's input: content='' additional_kwargs={} response_metadata={'model_provider': 'openai', 'finish_reason': 'tool_calls', 'model_name': 'qwen3.5:27b', 'system_fingerprint': 'fp_ollama'} id='lc_run--019d6b9f-280b-71b0-8761-c70d230d3303' tool_calls=[{'name': 'fetch_url', 'args': {'url': 'https://en.wikipedia.org/wiki/Mercedes_Sosa'}, 'id': 'call_m6wn6hei', 'type': 'tool_call'}] invalid_tool_calls=[] usage_metadata={'input_tokens': 5951, 'output_tokens': 38, 'total_tokens': 5989, 'input_token_details': {}, 'output_token_details': {}} tool_call_chunks=[{'name': 'fetch_url', 'args': '{"url":"https://en.wikipedia.org/wiki/Mercedes_Sosa"}', 'id': 'call_m6wn6hei', 'index': 0, 'type': 'tool_call_chunk'}] chunk_position='last'
+[36mTool's response: 
+Mercedes Sosa - Wikipedia
+Jump to content
+From Wikipedia, the free encyclopedia
+Argentine singer (1935–2009)
+Not to be confused with
+Mercedes Sola
+.
+In this
+Hispanic American name
+, the first or paternal
+surname
+is
+Sosa
+and the second or maternal family name is
+Girón
+.
+Mercedes Sosa
+Portrait by
+Annemarie Heinrich
+, 1960s
+Born
+Haydée Marta Mercedes Sosa Girón
+(
+1935-07-09
+)
+9 July 1935
+San Miguel de Tucumán
+, Tucumán, Argentina
+Died
+4 October 2009
+(2009-10-04)
+(aged 74)
+Buenos Aires
+, Argentina
+Occupation
+Singer
+Years active
+1950–2009
+Musical career
+Genres
+Folk
+nueva canción
+Instruments
+Vocals
+Musical artist
+Haydée Marta Mercedes Sosa Girón
+(9 July 1935
+[
+1
+]
+– 4 October 2009) was an Argentine singer who was popular throughout
+Latin America
+and many countries outside the region. With her roots in
+Argentine folk music
+, Sosa became one of the preeminent exponents of
+El nuevo cancionero
+. She gave voice to songs written by many Latin American songwriters. She was hailed as the "voice of t...(rest of response truncated)[39m
+------------------------------
+2026-04-08 01:46:10 - INFO     - openai._base_client:1693 - Retrying request to /chat/completions in 0.389843 seconds
+2026-04-08 01:47:10 - INFO     - openai._base_client:1693 - Retrying request to /chat/completions in 0.920545 seconds
+2026-04-08 01:47:46 - INFO     - nat.front_ends.fastapi.async_jobs.job_store:498 - Starting cleanup of expired jobs
+2026-04-08 01:47:46 - INFO     - nat.front_ends.fastapi.async_jobs.async_job:126 - Expired jobs cleaned up: 0
+2026-04-08 01:47:54 - INFO     - nat.observability.exporter_manager:269 - Started exporter 'phoenix'
+2026-04-08 01:48:11 - INFO     - openai._base_client:1693 - Retrying request to /chat/completions in 1.700048 seconds
+2026-04-08 01:48:54 - INFO     - openai._base_client:1693 - Retrying request to /chat/completions in 0.398791 seconds
+2026-04-08 01:49:13 - ERROR    - nat.plugins.langchain.agent.tool_calling_agent.agent:115 - [AGENT] Failed to call agent_node: Request timed out.
+2026-04-08 01:49:13 - ERROR    - nat.plugins.langchain.agent.tool_calling_agent.register:132 - [AGENT] Tool Calling Agent failed with exception: Request timed out.
+2026-04-08 01:49:13 - ERROR    - nat.builder.function:202 - Error with ainvoke in function with input: messages=[Message(content='How many studio albums were published by Mercedes Sosa between 2000 and 2009 (included)? You can use the latest 2022 version of english wikipedia.', role=<UserMessageContentRoleType.USER: 'user'>)] model=None frequency_penalty=0.0 logit_bias=None logprobs=None top_logprobs=None max_tokens=None n=1 presence_penalty=0.0 response_format=None seed=None service_tier=None stream=False stream_options=None temperature=1.0 top_p=None tools=None tool_choice=None parallel_tool_calls=True user=None. Error: Request timed out.
+2026-04-08 01:49:13 - WARNING  - nat.observability.exporter.span_exporter:387 - Not all spans were closed. Remaining: {'270ebb8c-f09a-4fe5-8c44-a6149b1fcd08': Span(name='<workflow>', context=SpanContext(trace_id=239956530848077568060638737016351632063, span_id=9305267159721725738), parent=None, start_time=1775626974773383936, end_time=None, attributes={'nat.event_type': 'WORKFLOW_START', 'nat.function.id': 'root', 'nat.function.name': 'root', 'nat.function.parent_id': 'unknown', 'nat.function.parent_name': 'unknown', 'nat.subspan.name': 'tool_calling_agent', 'nat.event_timestamp': 1775626974.7733839, 'nat.framework': 'unknown', 'nat.conversation.id': 'unknown', 'nat.workflow.run_id': 'acb02ce5-912d-4b18-98a9-9f9c7907dc20', 'nat.workflow.trace_id': 'b485f262375448ba949c168a3ff82abf', 'nat.span.kind': 'WORKFLOW', 'input.value': '{"messages":[{"content":"How many studio albums were published by Mercedes Sosa between 2000 and 2009 (included)? You can use the latest 2022 version of english wikipedia.","role":"user"}],"model":null,"frequency_penalty":0.0,"logit_bias":null,"logprobs":null,"top_logprobs":null,"max_tokens":null,"n":1,"presence_penalty":0.0,"response_format":null,"seed":null,"service_tier":null,"stream":false,"stream_options":null,"temperature":1.0,"top_p":null,"tools":null,"tool_choice":null,"parallel_tool_calls":true,"user":null}', 'input.mime_type': 'application/json', 'input.value_obj': '{"messages": [{"content": "How many studio albums were published by Mercedes Sosa between 2000 and 2009 (included)? You can use the latest 2022 version of english wikipedia.", "role": "user"}], "frequency_penalty": 0.0, "n": 1, "presence_penalty": 0.0, "stream": false, "temperature": 1.0, "parallel_tool_calls": true}'}, events=[], status=SpanStatus(code=<SpanStatusCode.OK: 'OK'>, message=None))}
+2026-04-08 01:49:13 - INFO     - nat.observability.exporter_manager:275 - Stopped exporter 'phoenix'
+2026-04-08 01:49:13 - ERROR    - nat.runtime.runner:243 - Error running workflow: Request timed out.
+2026-04-08 01:49:13 - ERROR    - nat.front_ends.fastapi.routes.v1_chat_completions:126 - Unhandled workflow error
+httpcore.ReadTimeout
+
+The above exception was the direct cause of the following exception:
+
+httpx.ReadTimeout
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/nat/front_ends/fastapi/routes/v1_chat_completions.py", line 122, in post_openai_api_compatible
+    result = await generate_single_response(payload, session, result_type=ChatResponse)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/nat/front_ends/fastapi/response_helpers.py", line 117, in generate_single_response
+    return await runner.result(to_type=result_type)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/nat/runtime/runner.py", line 218, in result
+    result = await self._entry_fn.ainvoke(self._input_message, to_type=to_type)  # type: ignore
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/nat/builder/function.py", line 193, in ainvoke
+    result = await invoke_callable(converted_input)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/nat/builder/function.py", line 371, in _ainvoke
+    return await self._ainvoke_fn(value)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/nat/plugins/langchain/agent/tool_calling_agent/register.py", line 114, in _response_fn
+    state = await graph.ainvoke(state, config={'recursion_limit': (config.max_iterations + 1) * 2})
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/langgraph/pregel/main.py", line 3479, in ainvoke
+    async for chunk in self.astream(
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/langgraph/pregel/main.py", line 3128, in astream
+    async for _ in runner.atick(
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/langgraph/pregel/_runner.py", line 304, in atick
+    await arun_with_retry(
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/langgraph/pregel/_retry.py", line 242, in arun_with_retry
+    return await task.proc.ainvoke(task.input, config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/langgraph/_internal/_runnable.py", line 705, in ainvoke
+    input = await asyncio.create_task(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/asyncio/futures.py", line 289, in __await__
+    yield self  # This tells Task to wait for completion.
+    ^^^^^^^^^^
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/asyncio/tasks.py", line 385, in __wakeup
+    future.result()
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/asyncio/futures.py", line 202, in result
+    raise self._exception.with_traceback(self._exception_tb)
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/asyncio/tasks.py", line 314, in __step_run_and_handle_result
+    result = coro.send(None)
+             ^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/langgraph/_internal/_runnable.py", line 473, in ainvoke
+    ret = await self.afunc(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/nat/plugins/langchain/agent/tool_calling_agent/agent.py", line 104, in agent_node
+    async for chunk in self.agent.astream({"messages": state.messages}):
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/langchain_core/runnables/base.py", line 3561, in astream
+    async for chunk in self.atransform(input_aiter(), config, **kwargs):
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/langchain_core/runnables/base.py", line 3543, in atransform
+    async for chunk in self._atransform_stream_with_config(
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/langchain_core/runnables/base.py", line 2430, in _atransform_stream_with_config
+    chunk = await coro_with_context(anext(iterator), context)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/asyncio/futures.py", line 289, in __await__
+    yield self  # This tells Task to wait for completion.
+    ^^^^^^^^^^
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/asyncio/tasks.py", line 385, in __wakeup
+    future.result()
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/asyncio/futures.py", line 202, in result
+    raise self._exception.with_traceback(self._exception_tb)
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/asyncio/tasks.py", line 314, in __step_run_and_handle_result
+    result = coro.send(None)
+             ^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/langchain_core/runnables/base.py", line 3510, in _atransform
+    async for output in final_pipeline:
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/langchain_core/runnables/base.py", line 5924, in atransform
+    async for item in self.bound.atransform(
+openai.APITimeoutError: Request timed out.
+During task with name 'agent' and id '405e15c4-5c82-5a90-0bd5-c5424c5f697e'
+2026-04-08 01:49:55 - INFO     - openai._base_client:1693 - Retrying request to /chat/completions in 0.816761 seconds
+2026-04-08 01:50:54 - INFO     - nat.observability.exporter_manager:269 - Started exporter 'phoenix'
+2026-04-08 01:50:56 - INFO     - openai._base_client:1693 - Retrying request to /chat/completions in 1.589444 seconds
+2026-04-08 01:51:54 - INFO     - openai._base_client:1693 - Retrying request to /chat/completions in 0.464176 seconds
+2026-04-08 01:51:57 - ERROR    - nat.plugins.langchain.agent.tool_calling_agent.agent:115 - [AGENT] Failed to call agent_node: Request timed out.
+2026-04-08 01:51:57 - ERROR    - nat.plugins.langchain.agent.tool_calling_agent.register:132 - [AGENT] Tool Calling Agent failed with exception: Request timed out.
+2026-04-08 01:51:57 - ERROR    - nat.builder.function:202 - Error with ainvoke in function with input: messages=[Message(content='Answer this question with ONLY the answer, no explanation.\nEnd with: FINAL ANSWER: [your answer]\n\nHow many studio albums were published by Mercedes Sosa between 2000 and 2009 (included)? You can use the latest 2022 version of english wikipedia.', role=<UserMessageContentRoleType.USER: 'user'>)] model=None frequency_penalty=0.0 logit_bias=None logprobs=None top_logprobs=None max_tokens=None n=1 presence_penalty=0.0 response_format=None seed=None service_tier=None stream=False stream_options=None temperature=1.0 top_p=None tools=None tool_choice=None parallel_tool_calls=True user=None. Error: Request timed out.
+2026-04-08 01:51:57 - WARNING  - nat.observability.exporter.span_exporter:387 - Not all spans were closed. Remaining: {'94863f27-cda2-4146-846e-0331c7420e05': Span(name='<workflow>', context=SpanContext(trace_id=338168923309069887293448974571827271966, span_id=12918493045204600169), parent=None, start_time=1775627274773857024, end_time=None, attributes={'nat.event_type': 'WORKFLOW_START', 'nat.function.id': 'root', 'nat.function.name': 'root', 'nat.function.parent_id': 'unknown', 'nat.function.parent_name': 'unknown', 'nat.subspan.name': 'tool_calling_agent', 'nat.event_timestamp': 1775627274.773857, 'nat.framework': 'unknown', 'nat.conversation.id': 'unknown', 'nat.workflow.run_id': '91c0da26-d26f-4ce5-867c-96f542993ded', 'nat.workflow.trace_id': 'fe68f72f58ea4494abeedb08a9c6991e', 'nat.span.kind': 'WORKFLOW', 'input.value': '{"messages":[{"content":"Answer this question with ONLY the answer, no explanation.\\nEnd with: FINAL ANSWER: [your answer]\\n\\nHow many studio albums were published by Mercedes Sosa between 2000 and 2009 (included)? You can use the latest 2022 version of english wikipedia.","role":"user"}],"model":null,"frequency_penalty":0.0,"logit_bias":null,"logprobs":null,"top_logprobs":null,"max_tokens":null,"n":1,"presence_penalty":0.0,"response_format":null,"seed":null,"service_tier":null,"stream":false,"stream_options":null,"temperature":1.0,"top_p":null,"tools":null,"tool_choice":null,"parallel_tool_calls":true,"user":null}', 'input.mime_type': 'application/json', 'input.value_obj': '{"messages": [{"content": "Answer this question with ONLY the answer, no explanation.\\nEnd with: FINAL ANSWER: [your answer]\\n\\nHow many studio albums were published by Mercedes Sosa between 2000 and 2009 (included)? You can use the latest 2022 version of english wikipedia.", "role": "user"}], "frequency_penalty": 0.0, "n": 1, "presence_penalty": 0.0, "stream": false, "temperature": 1.0, "parallel_tool_calls": true}'}, events=[], status=SpanStatus(code=<SpanStatusCode.OK: 'OK'>, message=None))}
+2026-04-08 01:51:57 - INFO     - nat.observability.exporter_manager:275 - Stopped exporter 'phoenix'
+2026-04-08 01:51:57 - ERROR    - nat.runtime.runner:243 - Error running workflow: Request timed out.
+2026-04-08 01:51:57 - ERROR    - nat.front_ends.fastapi.routes.v1_chat_completions:126 - Unhandled workflow error
+Traceback (most recent call last):
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 394, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/httpcore/_async/connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/httpcore/_async/connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/httpcore/_async/connection.py", line 103, in handle_async_request
+    return await self._connection.handle_async_request(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/httpcore/_async/http11.py", line 136, in handle_async_request
+    raise exc
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/httpcore/_async/http11.py", line 106, in handle_async_request
+    ) = await self._receive_response_headers(**kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/httpcore/_async/http11.py", line 177, in _receive_response_headers
+    event = await self._receive_event(timeout=timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/httpcore/_async/http11.py", line 217, in _receive_event
+    data = await self._network_stream.read(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/httpcore/_backends/anyio.py", line 32, in read
+    with map_exceptions(exc_map):
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ReadTimeout
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/openai/_base_client.py", line 1604, in request
+    response = await self._client.send(
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/httpx/_client.py", line 1629, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/httpx/_client.py", line 1657, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/httpx/_client.py", line 1694, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/httpx/_client.py", line 1730, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 393, in handle_async_request
+    with map_httpcore_exceptions():
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ReadTimeout
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/nat/front_ends/fastapi/routes/v1_chat_completions.py", line 122, in post_openai_api_compatible
+    result = await generate_single_response(payload, session, result_type=ChatResponse)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/nat/front_ends/fastapi/response_helpers.py", line 117, in generate_single_response
+    return await runner.result(to_type=result_type)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/nat/runtime/runner.py", line 218, in result
+    result = await self._entry_fn.ainvoke(self._input_message, to_type=to_type)  # type: ignore
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/nat/builder/function.py", line 193, in ainvoke
+    result = await invoke_callable(converted_input)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/nat/builder/function.py", line 371, in _ainvoke
+    return await self._ainvoke_fn(value)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/nat/plugins/langchain/agent/tool_calling_agent/register.py", line 114, in _response_fn
+    state = await graph.ainvoke(state, config={'recursion_limit': (config.max_iterations + 1) * 2})
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/langgraph/pregel/main.py", line 3479, in ainvoke
+    async for chunk in self.astream(
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/langgraph/pregel/main.py", line 3128, in astream
+    async for _ in runner.atick(
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/langgraph/pregel/_runner.py", line 304, in atick
+    await arun_with_retry(
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/langgraph/pregel/_retry.py", line 242, in arun_with_retry
+    return await task.proc.ainvoke(task.input, config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/langgraph/_internal/_runnable.py", line 705, in ainvoke
+    input = await asyncio.create_task(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/asyncio/futures.py", line 289, in __await__
+    yield self  # This tells Task to wait for completion.
+    ^^^^^^^^^^
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/asyncio/tasks.py", line 385, in __wakeup
+    future.result()
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/asyncio/futures.py", line 202, in result
+    raise self._exception.with_traceback(self._exception_tb)
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/asyncio/tasks.py", line 314, in __step_run_and_handle_result
+    result = coro.send(None)
+             ^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/langgraph/_internal/_runnable.py", line 473, in ainvoke
+    ret = await self.afunc(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/nat/plugins/langchain/agent/tool_calling_agent/agent.py", line 104, in agent_node
+    async for chunk in self.agent.astream({"messages": state.messages}):
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/langchain_core/runnables/base.py", line 3561, in astream
+    async for chunk in self.atransform(input_aiter(), config, **kwargs):
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/langchain_core/runnables/base.py", line 3543, in atransform
+    async for chunk in self._atransform_stream_with_config(
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/langchain_core/runnables/base.py", line 2430, in _atransform_stream_with_config
+    chunk = await coro_with_context(anext(iterator), context)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/asyncio/futures.py", line 289, in __await__
+    yield self  # This tells Task to wait for completion.
+    ^^^^^^^^^^
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/asyncio/tasks.py", line 385, in __wakeup
+    future.result()
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/asyncio/futures.py", line 202, in result
+    raise self._exception.with_traceback(self._exception_tb)
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/asyncio/tasks.py", line 314, in __step_run_and_handle_result
+    result = coro.send(None)
+             ^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/langchain_core/runnables/base.py", line 3510, in _atransform
+    async for output in final_pipeline:
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/langchain_core/runnables/base.py", line 5924, in atransform
+    async for item in self.bound.atransform(
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/nat/utils/exception_handlers/automatic_retries.py", line 289, in _agen_with_retry
+    async for item in fn(*args, **kw):
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/langchain_core/runnables/base.py", line 1607, in atransform
+    async for output in self.astream(final, config, **kwargs):
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/nat/utils/exception_handlers/automatic_retries.py", line 289, in _agen_with_retry
+    async for item in fn(*args, **kw):
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/langchain_core/language_models/chat_models.py", line 720, in astream
+    async for chunk in self._astream(
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/langchain_openai/chat_models/base.py", line 3190, in _astream
+    async for chunk in super()._astream(*args, **kwargs):
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/langchain_openai/chat_models/base.py", line 1694, in _astream
+    _handle_openai_api_error(e)
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/langchain_openai/chat_models/base.py", line 1667, in _astream
+    response = await self.async_client.create(**payload)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/openai/resources/chat/completions/completions.py", line 2714, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/openai/_base_client.py", line 1884, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/openai/_base_client.py", line 1622, in request
+    raise APITimeoutError(request=request) from err
+openai.APITimeoutError: Request timed out.
+During task with name 'agent' and id '1f02effa-3398-f38c-9c4e-2a425019d18d'
+2026-04-08 01:52:46 - INFO     - nat.front_ends.fastapi.async_jobs.job_store:498 - Starting cleanup of expired jobs
+2026-04-08 01:52:46 - INFO     - nat.front_ends.fastapi.async_jobs.async_job:126 - Expired jobs cleaned up: 0
+2026-04-08 01:52:51 - INFO     - httpx:1740 - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 01:53:24 - INFO     - nat.plugins.langchain.agent.tool_calling_agent.agent:110 - 
+------------------------------
+[AGENT]
+[33mAgent input: In the video https://www.youtube.com/watch?v=L1vXCYZAYYM, what is the highest number of bird species to be on camera simultaneously?
+
+[IMPORTANT: This question references a YouTube video. Call get_youtube_transcript with video_id='L1vXCYZAYYM' FIRST to get the spoken content before trying any web search.]
+[36mAgent's thoughts: 
+content="VIDEO — get_youtube_transcript(video_id='L1vXCYZAYYM')" additional_kwargs={} response_metadata={'model_provider': 'openai', 'finish_reason': 'tool_calls', 'model_name': 'qwen3.5:27b', 'system_fingerprint': 'fp_ollama'} id='lc_run--019d6ba4-c93b-78c2-9e5c-86d11f02831e' tool_calls=[{'name': 'get_youtube_transcript', 'args': {'video_id': 'L1vXCYZAYYM'}, 'id': 'call_i7is6d4v', 'type': 'tool_call'}] invalid_tool_calls=[] usage_metadata={'input_tokens': 2632, 'output_tokens': 87, 'total_tokens': 2719, 'input_token_details': {}, 'output_token_details': {}} tool_call_chunks=[{'name': 'get_youtube_transcript', 'args': '{"video_id":"L1vXCYZAYYM"}', 'id': 'call_i7is6d4v', 'index': 0, 'type': 'tool_call_chunk'}] chunk_position='last'[39m
+------------------------------
+2026-04-08 01:53:25 - INFO     - nat.plugins.langchain.agent.base:221 - 
+------------------------------
+[AGENT]
+[37mCalling tools: ['get_youtube_transcript']
+[33mTool's input: content="VIDEO — get_youtube_transcript(video_id='L1vXCYZAYYM')" additional_kwargs={} response_metadata={'model_provider': 'openai', 'finish_reason': 'tool_calls', 'model_name': 'qwen3.5:27b', 'system_fingerprint': 'fp_ollama'} id='lc_run--019d6ba4-c93b-78c2-9e5c-86d11f02831e' tool_calls=[{'name': 'get_youtube_transcript', 'args': {'video_id': 'L1vXCYZAYYM'}, 'id': 'call_i7is6d4v', 'type': 'tool_call'}] invalid_tool_calls=[] usage_metadata={'input_tokens': 2632, 'output_tokens': 87, 'total_tokens': 2719, 'input_token_details': {}, 'output_token_details': {}} tool_call_chunks=[{'name': 'get_youtube_transcript', 'args': '{"video_id":"L1vXCYZAYYM"}', 'id': 'call_i7is6d4v', 'index': 0, 'type': 'tool_call_chunk'}] chunk_position='last'
+[36mTool's response: 
+Error fetching transcript for video L1vXCYZAYYM: TranscriptsDisabled: 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=L1vXCYZAYYM! This is most likely caused by:
+
+Subtitles are disabled for this video
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem![39m
+------------------------------
+2026-04-08 01:53:27 - INFO:     Shutting down
+2026-04-08 01:53:27 - INFO:     Waiting for background tasks to complete. (CTRL+C to force quit)
+2026-04-08 01:53:27 - INFO:     Finished server process [97905]
+2026-04-08 01:53:27 - INFO     - nat.front_ends.fastapi.fastapi_front_end_plugin:253 - Cancelling periodic cleanup task.
+2026-04-08 01:53:27 - INFO     - distributed.scheduler:5613 - Client Client-c5326100-330d-11f1-be71-bbcccb8a156f requests to cancel 1 keys
+2026-04-08 01:53:27 - INFO     - distributed.scheduler:5635 - Scheduler cancels key periodic_cleanup-7c4d154d9c27a48a2ab7c2da3f2dd802.  Force=True
+2026-04-08 01:53:27 - INFO     - distributed.scheduler:5998 - Remove client Client-c5326100-330d-11f1-be71-bbcccb8a156f
+2026-04-08 01:53:27 - INFO     - distributed.core:908 - Received 'close-stream' from tcp://127.0.0.1:53201; closing.
+2026-04-08 01:53:27 - INFO     - distributed.scheduler:5998 - Remove client Client-c5326100-330d-11f1-be71-bbcccb8a156f
+2026-04-08 01:53:27 - INFO     - distributed.scheduler:5990 - Close client connection: Client-c5326100-330d-11f1-be71-bbcccb8a156f
+2026-04-08 01:53:27 - INFO     - distributed.scheduler:7609 - Retire worker addresses (stimulus_id='retire-workers-1775627607.750546') (0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10)
+2026-04-08 01:53:27 - INFO     - distributed.nanny:611 - Closing Nanny at 'tcp://127.0.0.1:53144'. Reason: nanny-close
+2026-04-08 01:53:27 - INFO     - distributed.nanny:858 - Nanny asking worker to close. Reason: nanny-close
+2026-04-08 01:53:27 - INFO     - distributed.nanny:611 - Closing Nanny at 'tcp://127.0.0.1:53145'. Reason: nanny-close
+2026-04-08 01:53:27 - INFO     - distributed.nanny:858 - Nanny asking worker to close. Reason: nanny-close
+2026-04-08 01:53:27 - INFO     - distributed.nanny:611 - Closing Nanny at 'tcp://127.0.0.1:53146'. Reason: nanny-close
+2026-04-08 01:53:27 - INFO     - distributed.nanny:858 - Nanny asking worker to close. Reason: nanny-close
+2026-04-08 01:53:27 - INFO     - distributed.nanny:611 - Closing Nanny at 'tcp://127.0.0.1:53147'. Reason: nanny-close
+2026-04-08 01:53:27 - INFO     - distributed.nanny:858 - Nanny asking worker to close. Reason: nanny-close
+2026-04-08 01:53:27 - INFO     - distributed.nanny:611 - Closing Nanny at 'tcp://127.0.0.1:53148'. Reason: nanny-close
+2026-04-08 01:53:27 - INFO     - distributed.nanny:858 - Nanny asking worker to close. Reason: nanny-close
+2026-04-08 01:53:27 - INFO     - distributed.nanny:611 - Closing Nanny at 'tcp://127.0.0.1:53149'. Reason: nanny-close
+2026-04-08 01:53:27 - INFO     - distributed.nanny:858 - Nanny asking worker to close. Reason: nanny-close
+2026-04-08 01:53:27 - INFO     - distributed.nanny:611 - Closing Nanny at 'tcp://127.0.0.1:53150'. Reason: nanny-close
+2026-04-08 01:53:27 - INFO     - distributed.nanny:858 - Nanny asking worker to close. Reason: nanny-close
+2026-04-08 01:53:27 - INFO     - distributed.nanny:611 - Closing Nanny at 'tcp://127.0.0.1:53151'. Reason: nanny-close
+2026-04-08 01:53:27 - INFO     - distributed.nanny:858 - Nanny asking worker to close. Reason: nanny-close
+2026-04-08 01:53:27 - INFO     - distributed.nanny:611 - Closing Nanny at 'tcp://127.0.0.1:53152'. Reason: nanny-close
+2026-04-08 01:53:27 - INFO     - distributed.nanny:858 - Nanny asking worker to close. Reason: nanny-close
+2026-04-08 01:53:27 - INFO     - distributed.nanny:611 - Closing Nanny at 'tcp://127.0.0.1:53153'. Reason: nanny-close
+2026-04-08 01:53:27 - INFO     - distributed.nanny:858 - Nanny asking worker to close. Reason: nanny-close
+2026-04-08 01:53:27 - INFO     - distributed.nanny:611 - Closing Nanny at 'tcp://127.0.0.1:53154'. Reason: nanny-close
+2026-04-08 01:53:27 - INFO     - distributed.nanny:858 - Nanny asking worker to close. Reason: nanny-close
+2026-04-08 01:53:27 - INFO     - distributed.core:908 - Received 'close-stream' from tcp://127.0.0.1:53178; closing.
+2026-04-08 01:53:27 - INFO     - distributed.scheduler:5439 - Remove worker addr: tcp://127.0.0.1:53172 name: 1 (stimulus_id='handle-worker-cleanup-1775627607.755799')
+2026-04-08 01:53:27 - INFO     - distributed.core:908 - Received 'close-stream' from tcp://127.0.0.1:53182; closing.
+2026-04-08 01:53:27 - INFO     - distributed.scheduler:5439 - Remove worker addr: tcp://127.0.0.1:53176 name: 2 (stimulus_id='handle-worker-cleanup-1775627607.756501')
+2026-04-08 01:53:27 - INFO     - distributed.batched:122 - Batched Comm Closed <TCP (closed) Scheduler connection to worker local=tcp://127.0.0.1:53141 remote=tcp://127.0.0.1:53182>
+Traceback (most recent call last):
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/distributed/batched.py", line 115, in _background_send
+    nbytes = yield coro
+             ^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/tornado/gen.py", line 783, in run
+    value = future.result()
+            ^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/asyncio/futures.py", line 202, in result
+    raise self._exception.with_traceback(self._exception_tb)
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/asyncio/tasks.py", line 314, in __step_run_and_handle_result
+    result = coro.send(None)
+             ^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/distributed/comm/tcp.py", line 263, in write
+    raise CommClosedError()
+distributed.comm.core.CommClosedError
+2026-04-08 01:53:27 - INFO     - distributed.core:908 - Received 'close-stream' from tcp://127.0.0.1:53200; closing.
+2026-04-08 01:53:27 - INFO     - distributed.core:908 - Received 'close-stream' from tcp://127.0.0.1:53180; closing.
+2026-04-08 01:53:27 - INFO     - distributed.core:908 - Received 'close-stream' from tcp://127.0.0.1:53197; closing.
+2026-04-08 01:53:27 - INFO     - distributed.core:908 - Received 'close-stream' from tcp://127.0.0.1:53191; closing.
+2026-04-08 01:53:27 - INFO     - distributed.scheduler:5439 - Remove worker addr: tcp://127.0.0.1:53198 name: 6 (stimulus_id='handle-worker-cleanup-1775627607.7648451')
+2026-04-08 01:53:27 - INFO     - distributed.scheduler:5439 - Remove worker addr: tcp://127.0.0.1:53173 name: 7 (stimulus_id='handle-worker-cleanup-1775627607.76605')
+2026-04-08 01:53:27 - INFO     - distributed.scheduler:5439 - Remove worker addr: tcp://127.0.0.1:53195 name: 8 (stimulus_id='handle-worker-cleanup-1775627607.766582')
+2026-04-08 01:53:27 - INFO     - distributed.core:908 - Received 'close-stream' from tcp://127.0.0.1:53189; closing.
+2026-04-08 01:53:27 - INFO     - distributed.scheduler:5439 - Remove worker addr: tcp://127.0.0.1:53187 name: 3 (stimulus_id='handle-worker-cleanup-1775627607.767179')
+2026-04-08 01:53:27 - INFO     - distributed.core:908 - Received 'close-stream' from tcp://127.0.0.1:53194; closing.
+2026-04-08 01:53:27 - INFO     - distributed.core:908 - Received 'close-stream' from tcp://127.0.0.1:53175; closing.
+2026-04-08 01:53:27 - INFO     - distributed.scheduler:5439 - Remove worker addr: tcp://127.0.0.1:53184 name: 9 (stimulus_id='handle-worker-cleanup-1775627607.76807')
+2026-04-08 01:53:27 - INFO     - distributed.core:908 - Received 'close-stream' from tcp://127.0.0.1:53186; closing.
+2026-04-08 01:53:27 - INFO     - distributed.scheduler:5439 - Remove worker addr: tcp://127.0.0.1:53192 name: 4 (stimulus_id='handle-worker-cleanup-1775627607.768304')
+2026-04-08 01:53:27 - INFO     - distributed.scheduler:5439 - Remove worker addr: tcp://127.0.0.1:53171 name: 5 (stimulus_id='handle-worker-cleanup-1775627607.768427')
+2026-04-08 01:53:27 - INFO     - distributed.scheduler:5439 - Remove worker addr: tcp://127.0.0.1:53183 name: 10 (stimulus_id='handle-worker-cleanup-1775627607.768783')
+2026-04-08 01:53:27 - INFO     - distributed.batched:122 - Batched Comm Closed <TCP (closed) Scheduler connection to worker local=tcp://127.0.0.1:53141 remote=tcp://127.0.0.1:53186>
+Traceback (most recent call last):
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/distributed/batched.py", line 115, in _background_send
+    nbytes = yield coro
+             ^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/tornado/gen.py", line 783, in run
+    value = future.result()
+            ^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/asyncio/futures.py", line 202, in result
+    raise self._exception.with_traceback(self._exception_tb)
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/asyncio/tasks.py", line 314, in __step_run_and_handle_result
+    result = coro.send(None)
+             ^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/distributed/comm/tcp.py", line 263, in write
+    raise CommClosedError()
+distributed.comm.core.CommClosedError
+2026-04-08 01:53:27 - INFO     - distributed.core:908 - Received 'close-stream' from tcp://127.0.0.1:53170; closing.
+2026-04-08 01:53:27 - INFO     - distributed.scheduler:5439 - Remove worker addr: tcp://127.0.0.1:53168 name: 0 (stimulus_id='handle-worker-cleanup-1775627607.8484962')
+2026-04-08 01:53:27 - INFO     - distributed.scheduler:5577 - Lost all workers
+2026-04-08 01:53:28 - INFO     - distributed.nanny:626 - Nanny at 'tcp://127.0.0.1:53150' closed.
+2026-04-08 01:53:28 - INFO     - distributed.nanny:626 - Nanny at 'tcp://127.0.0.1:53148' closed.
+2026-04-08 01:53:28 - INFO     - distributed.nanny:626 - Nanny at 'tcp://127.0.0.1:53145' closed.
+2026-04-08 01:53:28 - INFO     - distributed.nanny:626 - Nanny at 'tcp://127.0.0.1:53147' closed.
+2026-04-08 01:53:28 - INFO     - distributed.nanny:626 - Nanny at 'tcp://127.0.0.1:53149' closed.
+2026-04-08 01:53:28 - INFO     - distributed.nanny:626 - Nanny at 'tcp://127.0.0.1:53151' closed.
+2026-04-08 01:53:28 - INFO     - distributed.nanny:626 - Nanny at 'tcp://127.0.0.1:53153' closed.
+2026-04-08 01:53:28 - INFO     - distributed.nanny:626 - Nanny at 'tcp://127.0.0.1:53146' closed.
+2026-04-08 01:53:28 - INFO     - distributed.nanny:626 - Nanny at 'tcp://127.0.0.1:53154' closed.
+2026-04-08 01:53:28 - INFO     - distributed.nanny:626 - Nanny at 'tcp://127.0.0.1:53152' closed.
+2026-04-08 01:53:28 - INFO     - distributed.nanny:626 - Nanny at 'tcp://127.0.0.1:53144' closed.
+2026-04-08 01:53:28 - INFO     - distributed.scheduler:4338 - Closing scheduler. Reason: unknown
+2026-04-08 01:53:28 - INFO     - distributed.scheduler:4366 - Scheduler closing all comms
+[0m[0m2026-04-08 01:53:28 - ERROR:    Traceback (most recent call last):
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/nat/plugins/langchain/llm.py", line 234, in openai_langchain
+    yield _patch_llm_based_on_config(client, llm_config)
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/nat/builder/workflow_builder.py", line 1620, in from_config
+    yield builder
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/nat/front_ends/fastapi/fastapi_front_end_plugin_worker.py", line 113, in lifespan
+    yield
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/starlette/routing.py", line 701, in lifespan
+    await receive()
+GeneratorExit
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/starlette/routing.py", line 694, in lifespan
+    async with self.lifespan_context(app) as maybe_state:
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/contextlib.py", line 231, in __aexit__
+    await self.gen.athrow(value)
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/nat/front_ends/fastapi/fastapi_front_end_plugin_worker.py", line 109, in lifespan
+    async with WorkflowBuilder.from_config(self.config) as builder:
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/contextlib.py", line 231, in __aexit__
+    await self.gen.athrow(value)
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/nat/builder/workflow_builder.py", line 1618, in from_config
+    async with cls(general_config=config.general) as builder:
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/nat/builder/workflow_builder.py", line 445, in __aexit__
+    await self._exit_stack.__aexit__(*exc_details)
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/contextlib.py", line 754, in __aexit__
+    raise exc_details[1]
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/contextlib.py", line 737, in __aexit__
+    cb_suppress = await cb(*exc_details)
+                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/contextlib.py", line 231, in __aexit__
+    await self.gen.athrow(value)
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/nat/plugins/langchain/llm.py", line 236, in openai_langchain
+    await http_async_client.aclose()
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/httpx/_client.py", line 1985, in aclose
+    await self._transport.aclose()
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 406, in aclose
+    await self._pool.aclose()
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/httpcore/_async/connection_pool.py", line 353, in aclose
+    await self._close_connections(closing_connections)
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/httpcore/_async/connection_pool.py", line 343, in _close_connections
+    with AsyncShieldCancellation():
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/httpcore/_synchronization.py", line 203, in __init__
+    self._backend = current_async_library()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/httpcore/_synchronization.py", line 30, in current_async_library
+    environment = sniffio.current_async_library()
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/sniffio/_impl.py", line 93, in current_async_library
+    raise AsyncLibraryNotFoundError(
+sniffio._impl.AsyncLibraryNotFoundError: unknown async library, or not in async context
+
+2026-04-08 01:53:28 - ERROR    - asyncio:1833 - Task was destroyed but it is pending!
+task: <Task pending name='Task-483' coro=<LifespanOn.main() done, defined at /Users/brendan.a.murphy/src/projects/test_proj/nat-agent-lab/.venv/lib/python3.12/site-packages/uvicorn/lifespan/on.py:78> wait_for=<Future cancelled>>

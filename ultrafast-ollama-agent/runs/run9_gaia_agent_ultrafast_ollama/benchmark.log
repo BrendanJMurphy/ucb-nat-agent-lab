@@ -1,0 +1,41 @@
+Fetching GAIA questions from HuggingFace API...
+Got 20 questions from HuggingFace.
+
+Checking for attached files to download...
+GAIA files: 5 cached, 0 to download.
+
+[1/20] (L1) How many studio albums were published by Mercedes Sosa between 2000 and 2009 (in...
+    [retry reason: timeout]
+  [FAILED] [RETRY] (1080.1s) -> FAILED: Timed out after 720s (including retry)
+
+[2/20] (L1) In the video https://www.youtube.com/watch?v=L1vXCYZAYYM, what is the highest nu...
+    [retry reason: http_error]
+  [FAILED] [RETRY] (10823.3s) -> FAILED: 422 Client Error: Unprocessable Entity for url: http://localhost:8000/v1/chat/completions
+
+[3/20] (L1) .rewsna eht sa "tfel" drow eht fo etisoppo eht etirw ,ecnetnes siht dnatsrednu u...
+    [retry reason: http_error]
+  [FAILED] [RETRY] (1201.4s) -> FAILED: 422 Client Error: Unprocessable Entity for url: http://localhost:8000/v1/chat/completions
+
+[4/20] (L1) Review the chess position provided in the image. It is black's turn. Provide the...
+    [retry reason: http_error]
+  [FAILED] [RETRY] (1201.1s) -> FAILED: 422 Client Error: Unprocessable Entity for url: http://localhost:8000/v1/chat/completions
+
+[5/20] (L1) Who nominated the only Featured Article on English Wikipedia about a dinosaur th...
+    [retry reason: http_error]
+  [FAILED] [RETRY] (5575.5s) -> FAILED: 422 Client Error: Unprocessable Entity for url: http://localhost:8000/v1/chat/completions
+
+[6/20] (L1) Given this table defining * on the set S = {a, b, c, d, e}
+
+|*|a|b|c|d|e|
+|---|-...
+    [retry reason: http_error]
+  [FAILED] [RETRY] (2126.0s) -> FAILED: 422 Client Error: Unprocessable Entity for url: http://localhost:8000/v1/chat/completions
+
+[7/20] (L1) Examine the video at https://www.youtube.com/watch?v=1htKBjuUWec.
+
+What does Tea...
+    [retry reason: http_error]
+  [FAILED] [RETRY] (1201.1s) -> FAILED: 422 Client Error: Unprocessable Entity for url: http://localhost:8000/v1/chat/completions
+
+[8/20] (L1) What is the surname of the equine veterinarian mentioned in 1.E Exercises from t...
+    [retry reason: http_error]
